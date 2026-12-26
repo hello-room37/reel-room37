@@ -1,0 +1,2 @@
+proyectos/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+proyectos/**/*.webm filter=lfs diff=lfs merge=lfs -text

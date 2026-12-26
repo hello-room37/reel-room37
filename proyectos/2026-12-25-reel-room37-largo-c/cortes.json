@@ -1,0 +1,604 @@
+{
+	"keep": [
+		{
+			"desde": 0,
+			"hasta": 3.3
+		},
+		{
+			"desde": 3.7,
+			"hasta": 7.933333333333334
+		},
+		{
+			"desde": 8.166666666666666,
+			"hasta": 13.266666666666667
+		},
+		{
+			"desde": 13.366666666666667,
+			"hasta": 15.866666666666667
+		},
+		{
+			"desde": 15.966666666666667,
+			"hasta": 17.366666666666667
+		},
+		{
+			"desde": 17.5,
+			"hasta": 19.933333333333334
+		},
+		{
+			"desde": 20.033333333333335,
+			"hasta": 21.2
+		},
+		{
+			"desde": 21.433333333333334,
+			"hasta": 23.166666666666668
+		},
+		{
+			"desde": 23.633333333333333,
+			"hasta": 26.133333333333333
+		},
+		{
+			"desde": 26.433333333333334,
+			"hasta": 30.233333333333334
+		},
+		{
+			"desde": 30.4,
+			"hasta": 33.56666666666667
+		},
+		{
+			"desde": 33.8,
+			"hasta": 36.5
+		},
+		{
+			"desde": 36.7,
+			"hasta": 41.46666666666667
+		},
+		{
+			"desde": 41.733333333333334,
+			"hasta": 43.4
+		},
+		{
+			"desde": 43.833333333333336,
+			"hasta": 49.56666666666667
+		},
+		{
+			"desde": 50.03333333333333,
+			"hasta": 51.36666666666667
+		},
+		{
+			"desde": 51.6,
+			"hasta": 56.266666666666666
+		},
+		{
+			"desde": 56.666666666666664,
+			"hasta": 58.2
+		},
+		{
+			"desde": 58.36666666666667,
+			"hasta": 61.13333333333333
+		},
+		{
+			"desde": 61.4,
+			"hasta": 67.03333333333333
+		},
+		{
+			"desde": 67.2,
+			"hasta": 70.43333333333334
+		},
+		{
+			"desde": 70.6,
+			"hasta": 72
+		}
+	],
+	"velocidad": 1,
+	"velocidad_fuente": "estilo/estilos/estilo-a/perfil.json (motor.velocidad: Decisión del creador 2026-11-07: \"Velocidad 1.0, aires normales\". No se midió en los reels de referencia.)",
+	"aires": {
+		"hueco_minimo_s": 0.3,
+		"umbral_sobre_piso_db": 12,
+		"fuente": "estilo/estilos/estilo-a/perfil.json (motor.aires: Decisión del creador 2026-11-07: \"Velocidad 1.0, aires normales\" (valores por defecto: corta pausas de más de 0.3 s).)"
+	},
+	"metodo": "texto aprobado (proyectos/2026-12-25-reel-room37-largo-c/texto-revisado.txt) + silencios de más de 0.3 s",
+	"parametros": {
+		"version": 1,
+		"fps": 30,
+		"huecoMinimoS": 0.3,
+		"padAntesS": 0.08,
+		"padDespuesS": 0.12,
+		"radioValleS": 0.08,
+		"ventanaValleS": 0.02,
+		"toleranciaValleDb": 3,
+		"guardiaS": 0.03,
+		"guardiaDescartadaS": 0.01,
+		"corteMinimoS": 0.1,
+		"quitarSueltosS": 0,
+		"energia": {
+			"ventanaS": 0.01,
+			"saltoS": 0.001,
+			"pisoPercentil": 0.02,
+			"pisoRadioS": 5,
+			"pisoMinimoDbfs": -90,
+			"vozSobrePisoDb": 6,
+			"umbralSobrePisoDb": 12,
+			"umbralBajoVozDb": 18,
+			"huecoVozS": 0.02,
+			"vozMinimaS": 0.06,
+			"vozBajoMedianaDb": 12
+		},
+		"tomas": {
+			"pausaFraseS": 0.6,
+			"cercaniaS": 10,
+			"similitudMinima": 0.6,
+			"comunesMinimas": 3,
+			"arranquePalabras": 3,
+			"arranqueMinimo": 2,
+			"arranquePosteriorMinimo": 3,
+			"arranqueProporcionMinima": 0.5,
+			"falsoArranqueMax": 3,
+			"falsoArranqueDesfase": 1
+		},
+		"orillaAjena": {
+			"huecoS": 0.15,
+			"maxS": 0.25,
+			"fueraS": 0.05
+		}
+	},
+	"calibracion": {
+		"archivo": "estilo/calibracion-cortes.json",
+		"sha256": "8cfb3fa251cfcadd91b92a1d076a6cf03df08215e0877e8b027d9b0221f346ee",
+		"cambios": []
+	},
+	"texto": {
+		"modo": "aprobado",
+		"archivo": "proyectos/2026-12-25-reel-room37-largo-c/texto-revisado.txt",
+		"sha256": "b9ca649b296ec004c385497d577e86c071901fd80725995c2ee67d7a8a115063"
+	},
+	"duracion_original_s": 72.2,
+	"duracion_base_s": 66.766667,
+	"duracion_sin_acelerar_s": 66.766667,
+	"tramos": 22,
+	"resumen": {
+		"silencios": 21,
+		"silencios_s": 5.233333,
+		"cortes_con_descartadas": 0,
+		"descartadas_s": 0,
+		"inicio_y_final_s": 0.2,
+		"frases": 23,
+		"frases_descartadas": 0,
+		"palabras": 200,
+		"palabras_que_quedan": 200
+	},
+	"cortes": [
+		{
+			"desde": 3.3,
+			"hasta": 3.7,
+			"duracion_s": 0.4,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 7.933333333333334,
+			"hasta": 8.166666666666666,
+			"duracion_s": 0.233333,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 13.266666666666667,
+			"hasta": 13.366666666666667,
+			"duracion_s": 0.1,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 15.866666666666667,
+			"hasta": 15.966666666666667,
+			"duracion_s": 0.1,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 17.366666666666667,
+			"hasta": 17.5,
+			"duracion_s": 0.133333,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 19.933333333333334,
+			"hasta": 20.033333333333335,
+			"duracion_s": 0.1,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 21.2,
+			"hasta": 21.433333333333334,
+			"duracion_s": 0.233333,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 23.166666666666668,
+			"hasta": 23.633333333333333,
+			"duracion_s": 0.466667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 26.133333333333333,
+			"hasta": 26.433333333333334,
+			"duracion_s": 0.3,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 30.233333333333334,
+			"hasta": 30.4,
+			"duracion_s": 0.166667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 33.56666666666667,
+			"hasta": 33.8,
+			"duracion_s": 0.233333,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 36.5,
+			"hasta": 36.7,
+			"duracion_s": 0.2,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 41.46666666666667,
+			"hasta": 41.733333333333334,
+			"duracion_s": 0.266667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 43.4,
+			"hasta": 43.833333333333336,
+			"duracion_s": 0.433333,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 49.56666666666667,
+			"hasta": 50.03333333333333,
+			"duracion_s": 0.466667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 51.36666666666667,
+			"hasta": 51.6,
+			"duracion_s": 0.233333,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 56.266666666666666,
+			"hasta": 56.666666666666664,
+			"duracion_s": 0.4,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 58.2,
+			"hasta": 58.36666666666667,
+			"duracion_s": 0.166667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 61.13333333333333,
+			"hasta": 61.4,
+			"duracion_s": 0.266667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 67.03333333333333,
+			"hasta": 67.2,
+			"duracion_s": 0.166667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 70.43333333333334,
+			"hasta": 70.6,
+			"duracion_s": 0.166667,
+			"motivo": "silencio",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		},
+		{
+			"desde": 72,
+			"hasta": 72.2,
+			"duracion_s": 0.2,
+			"motivo": "final",
+			"palabras": [],
+			"voz_s": 0,
+			"voz_sin_palabras_s": 0
+		}
+	],
+	"frases": [
+		{
+			"i0": 0,
+			"i1": 10,
+			"texto": "Tu marketing no está mal, pero falta que trabaje en equipo.",
+			"d": 0.151,
+			"h": 3.18,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 11,
+			"i1": 23,
+			"texto": "Ya tienes página web, tienes campañas, tienes un CRM, pero todo sigue igual.",
+			"d": 3.743,
+			"h": 7.804,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 24,
+			"i1": 37,
+			"texto": "Y quizá ya lo intentaste arreglar, cambiaste de agencia, pero las ventas siguen igual.",
+			"d": 8.246,
+			"h": 13.162,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 38,
+			"i1": 50,
+			"texto": "Rediseñaste tu página y sí se ve mejor, pero el problema sigue ahí.",
+			"d": 13.524,
+			"h": 17.261,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 51,
+			"i1": 63,
+			"texto": "Quizá hasta le metiste más dinero a las campañas y llegaron más leads.",
+			"d": 17.599,
+			"h": 21.08,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 64,
+			"i1": 68,
+			"texto": "Pero las ventas no aumentaron.",
+			"d": 21.539,
+			"h": 23.054,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 69,
+			"i1": 77,
+			"texto": "Ninguna de las piezas está mal, pero están solas.",
+			"d": 23.683,
+			"h": 26.03,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 78,
+			"i1": 85,
+			"texto": "Piensa como si fueras a construir una casa.",
+			"d": 26.564,
+			"h": 28.355,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 86,
+			"i1": 90,
+			"texto": "No compras primero las ventanas.",
+			"d": 28.625,
+			"h": 30.141,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 91,
+			"i1": 94,
+			"texto": "Primero haces un plano.",
+			"d": 30.491,
+			"h": 31.996,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 95,
+			"i1": 100,
+			"texto": "Lo mismo pasa con tu marketing.",
+			"d": 32.189,
+			"h": 33.399,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 101,
+			"i1": 107,
+			"texto": "En room37 lo llamamos Arquitectura de Crecimiento.",
+			"d": 33.938,
+			"h": 36.382,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 108,
+			"i1": 118,
+			"texto": "La estructura consiste en atraer, convertir y conservar a tus clientes.",
+			"d": 36.747,
+			"h": 41.341,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 119,
+			"i1": 124,
+			"texto": "Y esto consta de tres pasos.",
+			"d": 41.832,
+			"h": 43.266,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 125,
+			"i1": 126,
+			"texto": "Uno: descubrimiento.",
+			"d": 43.919,
+			"h": 45.193,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 127,
+			"i1": 137,
+			"texto": "Entendemos tu negocio, tu mercado y qué está frenando tu crecimiento.",
+			"d": 45.489,
+			"h": 49.43,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 138,
+			"i1": 155,
+			"texto": "Dos: diseñamos tu mensaje, tu marca y el camino que lleva la persona hasta convertirse en tu cliente.",
+			"d": 50.172,
+			"h": 56.155,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 156,
+			"i1": 157,
+			"texto": "Tres: implementamos.",
+			"d": 56.806,
+			"h": 58.094,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 158,
+			"i1": 166,
+			"texto": "Ponemos todo el sistema en marcha, medimos y ajustamos.",
+			"d": 58.444,
+			"h": 61.007,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 167,
+			"i1": 170,
+			"texto": "Así todo trabaja junto.",
+			"d": 61.537,
+			"h": 62.835,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 171,
+			"i1": 178,
+			"texto": "Tu página web, tus campañas y tu CRM.",
+			"d": 63.133,
+			"h": 65.459,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 179,
+			"i1": 195,
+			"texto": "Si ya inviertes en marketing y los resultados no son lo que esperas, agenda una sesión conmigo.",
+			"d": 65.794,
+			"h": 70.316,
+			"descartada": false,
+			"motivo": null
+		},
+		{
+			"i0": 196,
+			"i1": 199,
+			"texto": "Link en mi biografía.",
+			"d": 70.686,
+			"h": 71.893,
+			"descartada": false,
+			"motivo": null
+		}
+	],
+	"verificacion": {
+		"bordes": 44,
+		"dentro_de_palabra": 0,
+		"palabras_partidas": 0,
+		"descartadas_dentro": 0,
+		"junturas": [],
+		"palabras_distintas_al_texto": 0
+	},
+	"energia": {
+		"voz_mediana_dbfs": -22.971535,
+		"umbral_mediano_dbfs": -43.068915,
+		"piso_mediano_dbfs": -55.068915,
+		"palabras_recortadas": 41,
+		"palabras_sin_voz": [
+			{
+				"i": 92,
+				"t": "haces",
+				"d": 31.071
+			},
+			{
+				"i": 144,
+				"t": "y",
+				"d": 53.191
+			}
+		]
+	}
+}

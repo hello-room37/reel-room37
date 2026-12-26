@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"nombre": "Edmundo",
+	"handle": "room37.mx",
+	"plataforma": "instagram",
+	"idioma": "es",
+	"estilo_activo": "estilo-room37",
+	"corpus": {
+		"instagram_id": null,
+		"carpetas_apify": [],
+		"carpetas_ytdlp": [],
+		"carpetas_extra": [],
+		"crudos": []
+	},
+	"sfx": {
+		"solo_fuentes": [],
+		"pixabay": null
+	},
+	"voz": null,
+	"whisper_modelo": null
+}

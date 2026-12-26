@@ -1,0 +1,917 @@
+{
+	"version": 1,
+	"slug": "2026-12-25-reel-room37-largo-c",
+	"creado_en": "2026-12-26T01:47:32.045Z",
+	"actualizado_en": "2026-12-26T02:31:19.375Z",
+	"original": {
+		"ruta": "proyectos/2026-12-25-reel-room37-largo-c/premontaje.mp4",
+		"sha256": "06fa079b6caddf293c5fab48c76031eeb7a78bc6ea73c48064c1a31f3c27584f",
+		"tamano_bytes": 195581987,
+		"mtime": "2026-12-26T02:16:06.755Z"
+	},
+	"etapas": {
+		"ingesta": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/premontaje.mp4",
+					"sha256": "06fa079b6caddf293c5fab48c76031eeb7a78bc6ea73c48064c1a31f3c27584f",
+					"bytes": 195581987
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"audio16k": {
+					"stream": 1,
+					"filtro": "aresample=async=1:first_pts=0",
+					"canales": 1,
+					"muestreo": 16000,
+					"codec": "pcm_s16le"
+				}
+			},
+			"parametros_sha256": "e7393fee293f3b2d4e7de9d634398adb7899e4ac48a06cf577d8acb24a1d8930",
+			"salidas": [
+				{
+					"ruta": "audio16k.wav",
+					"sha256": "e5c98dbcd9aa3adbe6998a752b733688fa07cf062426d746d9918c2e62677069",
+					"bytes": 2310444
+				}
+			],
+			"terminado_en": "2026-12-26T02:16:22.990Z",
+			"duracion_wav_s": 72.2,
+			"duracion_proceso_s": 0.23
+		},
+		"cortes": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/transcripcion.json",
+					"sha256": "7f5fcee71b4f51a906ce74905fbe0539fc3d22c4903b83b9026caa380c410077",
+					"bytes": 18498
+				},
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/audio16k.wav",
+					"sha256": "e5c98dbcd9aa3adbe6998a752b733688fa07cf062426d746d9918c2e62677069",
+					"bytes": 2310444
+				},
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/texto-revisado.txt",
+					"sha256": "b9ca649b296ec004c385497d577e86c071901fd80725995c2ee67d7a8a115063",
+					"bytes": 1201
+				},
+				{
+					"ruta": "estilo/calibracion-cortes.json",
+					"sha256": "8cfb3fa251cfcadd91b92a1d076a6cf03df08215e0877e8b027d9b0221f346ee",
+					"bytes": 740
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"fps": 30,
+				"huecoMinimoS": 0.3,
+				"padAntesS": 0.08,
+				"padDespuesS": 0.12,
+				"radioValleS": 0.08,
+				"ventanaValleS": 0.02,
+				"toleranciaValleDb": 3,
+				"guardiaS": 0.03,
+				"guardiaDescartadaS": 0.01,
+				"corteMinimoS": 0.1,
+				"quitarSueltosS": 0,
+				"energia": {
+					"ventanaS": 0.01,
+					"saltoS": 0.001,
+					"pisoPercentil": 0.02,
+					"pisoRadioS": 5,
+					"pisoMinimoDbfs": -90,
+					"vozSobrePisoDb": 6,
+					"umbralSobrePisoDb": 12,
+					"umbralBajoVozDb": 18,
+					"huecoVozS": 0.02,
+					"vozMinimaS": 0.06,
+					"vozBajoMedianaDb": 12
+				},
+				"tomas": {
+					"pausaFraseS": 0.6,
+					"cercaniaS": 10,
+					"similitudMinima": 0.6,
+					"comunesMinimas": 3,
+					"arranquePalabras": 3,
+					"arranqueMinimo": 2,
+					"arranquePosteriorMinimo": 3,
+					"arranqueProporcionMinima": 0.5,
+					"falsoArranqueMax": 3,
+					"falsoArranqueDesfase": 1
+				},
+				"orillaAjena": {
+					"huecoS": 0.15,
+					"maxS": 0.25,
+					"fueraS": 0.05
+				},
+				"modo": "aprobado",
+				"velocidad": 1
+			},
+			"parametros_sha256": "07d73befc3e1b179d595de0b69c04d29fcccc3cd97e0441fe491a4add2f30eb3",
+			"salidas": [
+				{
+					"ruta": "cortes.json",
+					"sha256": "08106cc00bc777720565d92cf0183217fd71e6249a53a9e14be616cbf4883b7e",
+					"bytes": 11957
+				},
+				{
+					"ruta": "transcripcion-base.json",
+					"sha256": "deaa6f69c118fd9455264713255565cc45c5315758ab0be94d4355a7a6b38f65",
+					"bytes": 20537
+				},
+				{
+					"ruta": "texto-aprobado.txt",
+					"sha256": "b9ca649b296ec004c385497d577e86c071901fd80725995c2ee67d7a8a115063",
+					"bytes": 1201
+				}
+			],
+			"terminado_en": "2026-12-26T02:16:23.378Z",
+			"duracion_proceso_s": 0.059,
+			"duracion_original_s": 72.2,
+			"duracion_base_s": 66.766667,
+			"duracion_sin_acelerar_s": 66.766667,
+			"velocidad_fuente": "estilo/estilos/estilo-a/perfil.json (motor.velocidad: Decisión del creador 2026-11-07: \"Velocidad 1.0, aires normales\". No se midió en los reels de referencia.)",
+			"tramos": 22,
+			"dentro_de_palabra": 0,
+			"junturas": 0
+		},
+		"base": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/premontaje.mp4",
+					"sha256": "06fa079b6caddf293c5fab48c76031eeb7a78bc6ea73c48064c1a31f3c27584f",
+					"bytes": 195581987
+				},
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/cortes.json",
+					"sha256": "08106cc00bc777720565d92cf0183217fd71e6249a53a9e14be616cbf4883b7e",
+					"bytes": 11957
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"tramos_cuadros": [
+					[
+						0,
+						99
+					],
+					[
+						111,
+						238
+					],
+					[
+						245,
+						398
+					],
+					[
+						401,
+						476
+					],
+					[
+						479,
+						521
+					],
+					[
+						525,
+						598
+					],
+					[
+						601,
+						636
+					],
+					[
+						643,
+						695
+					],
+					[
+						709,
+						784
+					],
+					[
+						793,
+						907
+					],
+					[
+						912,
+						1007
+					],
+					[
+						1014,
+						1095
+					],
+					[
+						1101,
+						1244
+					],
+					[
+						1252,
+						1302
+					],
+					[
+						1315,
+						1487
+					],
+					[
+						1501,
+						1541
+					],
+					[
+						1548,
+						1688
+					],
+					[
+						1700,
+						1746
+					],
+					[
+						1751,
+						1834
+					],
+					[
+						1842,
+						2011
+					],
+					[
+						2016,
+						2113
+					],
+					[
+						2118,
+						2160
+					]
+				],
+				"fps": 30,
+				"lienzo": [
+					1440,
+					2560
+				],
+				"fade_ms": 15,
+				"video": {
+					"codec": "libx264",
+					"crf": 15,
+					"preset": "medium",
+					"g": 15,
+					"pix_fmt": "yuv420p"
+				},
+				"audio": {
+					"codec": "aac",
+					"bitrate": "256k",
+					"muestreo": 48000,
+					"canales": 2
+				}
+			},
+			"parametros_sha256": "4af388685694c3088a504351c76b72d6f0b36dc61e1f7f6c7278efefb4e74a82",
+			"salidas": [
+				{
+					"ruta": "base.mp4",
+					"sha256": "525f9f336969483f2cac04626e0b313168f46cda1a61821867e3a15c023fc171",
+					"bytes": 231265448
+				}
+			],
+			"terminado_en": "2026-12-26T02:17:49.664Z",
+			"verificacion": {
+				"ok": true,
+				"problemas": [],
+				"ancho": 1440,
+				"alto": 2560,
+				"r_frame_rate": "30/1",
+				"rotacion": 0,
+				"cuadros": 2003,
+				"cuadros_esperados": 2003,
+				"duracion_video_s": 66.766667,
+				"duracion_audio_s": 66.766667,
+				"dif_cuadros_audio_video": 0
+			},
+			"duracion_proceso_s": 85.96,
+			"cortes": "proyectos/2026-12-25-reel-room37-largo-c/cortes.json",
+			"encuadre": null,
+			"velocidad_origen": "cortes.json",
+			"duracion_sin_acelerar_s": 66.766667,
+			"tramos_base_s": [
+				[
+					0,
+					3.3
+				],
+				[
+					3.3,
+					7.533333
+				],
+				[
+					7.533333,
+					12.633333
+				],
+				[
+					12.633333,
+					15.133333
+				],
+				[
+					15.133333,
+					16.533333
+				],
+				[
+					16.533333,
+					18.966667
+				],
+				[
+					18.966667,
+					20.133333
+				],
+				[
+					20.133333,
+					21.866667
+				],
+				[
+					21.866667,
+					24.366667
+				],
+				[
+					24.366667,
+					28.166667
+				],
+				[
+					28.166667,
+					31.333333
+				],
+				[
+					31.333333,
+					34.033333
+				],
+				[
+					34.033333,
+					38.8
+				],
+				[
+					38.8,
+					40.466667
+				],
+				[
+					40.466667,
+					46.2
+				],
+				[
+					46.2,
+					47.533333
+				],
+				[
+					47.533333,
+					52.2
+				],
+				[
+					52.2,
+					53.733333
+				],
+				[
+					53.733333,
+					56.5
+				],
+				[
+					56.5,
+					62.133333
+				],
+				[
+					62.133333,
+					65.366667
+				],
+				[
+					65.366667,
+					66.766667
+				]
+			]
+		},
+		"cara": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/base.mp4",
+					"sha256": "21b93fbac3fa070eacad72726bf5877015ebcfb5deb07c07651671bfd3e54573",
+					"bytes": 231247290
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"cortes_s": [
+					3.3,
+					7.533333333333333,
+					12.633333333333333,
+					15.133333333333333,
+					16.533333333333335,
+					18.966666666666665,
+					20.133333333333333,
+					21.866666666666667,
+					24.366666666666667,
+					28.166666666666668,
+					31.333333333333332,
+					34.03333333333333,
+					38.8,
+					40.46666666666667,
+					46.2,
+					47.53333333333333,
+					52.2,
+					53.733333333333334,
+					56.5,
+					62.13333333333333,
+					65.36666666666666
+				],
+				"silueta": true,
+				"analisis": {
+					"fps_objetivo": 10,
+					"ancho_analisis": 720,
+					"min_confianza": 0.5,
+					"min_ancho_px": 40,
+					"factor_ancho_minimo": 0.4,
+					"iou_continuidad": 0.3,
+					"bono_continuidad": 2,
+					"memoria_continuidad": 3,
+					"hueco_max_muestras": 3,
+					"ventana_mediana": 3,
+					"alfa_ema": 0.4,
+					"coronilla_min": 0.1,
+					"coronilla_max": 0.65,
+					"lado_min": -0.2,
+					"lado_max": 0.5,
+					"min_muestras_factor": 5,
+					"borde_fuerza_min": 12,
+					"borde_min_f": -0.03,
+					"borde_max_f": 0.15,
+					"umbral_zoom": 0.07,
+					"margen_ventana_s": 0.2
+				},
+				"supuestos": {
+					"coronilla_factor": 0.3,
+					"lado_factor": 0.12,
+					"barbilla_sin_contorno": 1,
+					"boca_factor": 0.18
+				},
+				"codigo_sha256": "e7424cedb6a6317251dd6aad572b57dc5d09f6729ebf5f3da0f7b2f8cfde3be9"
+			},
+			"parametros_sha256": "348018f3fc37b93b3a7ad6d6e5beb75acbe5029f66a9959a21fc5103158ebb80",
+			"salidas": [
+				{
+					"ruta": "cara.json",
+					"sha256": "e352b856a08fafa87fcb665186fd00774f495fb75af7302387657752c74f2199",
+					"bytes": 618874
+				}
+			],
+			"terminado_en": "2026-12-26T01:54:00.225Z",
+			"resumen": {
+				"cobertura": 1,
+				"cobertura_muestras": 1,
+				"barbilla_y": {
+					"p50": 1329.6,
+					"p90": 1396.2,
+					"max": 1426.9
+				},
+				"boca_y": {
+					"p50": 1146.9,
+					"p90": 1197.8,
+					"max": 1228.9
+				},
+				"coronilla_y": {
+					"p10": 282.3,
+					"p50": 367.5,
+					"min": 249.7
+				},
+				"cuadros": 2003,
+				"cuadros_sin_cara": 0,
+				"muestras": 668,
+				"muestras_con_cara": 668,
+				"muestras_varias_caras": 0,
+				"muestras_rellenadas": 0,
+				"barbillas_estimadas": 0,
+				"barbillas_borde": 657,
+				"barbilla_borde_px": {
+					"p50": 12.1,
+					"p90": 38.7,
+					"max": 66.1
+				},
+				"bocas_medidas": 668,
+				"coronillas_medidas": 668,
+				"lados_medidos": 668,
+				"factores": {
+					"barbilla": {
+						"valor": 1.116,
+						"n": 668,
+						"fuente": "contorno (este video)"
+					},
+					"coronilla": {
+						"valor": 0.503,
+						"n": 668,
+						"fuente": "silueta (este video)"
+					},
+					"lado": {
+						"valor": 0.054,
+						"n": 1336,
+						"fuente": "silueta (este video)"
+					},
+					"boca": {
+						"valor": 0.304,
+						"n": 668,
+						"fuente": "labios (este video)"
+					}
+				}
+			},
+			"tiempos_s": {
+				"vision": 13.93,
+				"total": 14.01
+			},
+			"duracion_proceso_s": 14.01
+		},
+		"render-v2": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/edicion-v2.json",
+					"sha256": "3b57df06f056adfe0356ed7ede894f8f5a00872e94dfce2dd87c8e611c2df7f9",
+					"bytes": 37770
+				},
+				{
+					"ruta": "public/p/2026-12-25-reel-room37-largo-c/base.mp4",
+					"sha256": "21b93fbac3fa070eacad72726bf5877015ebcfb5deb07c07651671bfd3e54573",
+					"bytes": 231247290
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"tipo": "final",
+				"composicion": "Reel",
+				"remotion": "4.0.532",
+				"codigo_sha256": "9e05349be0e44d3614ceb201c8b92dfeb03ee90552271c5d9c22220f0d2e9978",
+				"video": {
+					"codec": "h264",
+					"crf": 16,
+					"x264Preset": "medium",
+					"pixelFormat": "yuv420p",
+					"imageFormat": "jpeg",
+					"jpegQuality": 95,
+					"colorSpace": "bt709"
+				},
+				"audio": {
+					"muestreo": 48000,
+					"aac": "256k",
+					"wav": "pcm_s24le",
+					"loudnorm": {
+						"I": -14,
+						"TP": -1.5,
+						"LRA": 11
+					},
+					"tp_maximo": -1,
+					"tp_reintento": -2
+				}
+			},
+			"parametros_sha256": "9e482407bf6f6ec0a9d1142f7195802a5dc4be2e5d540d753cb25824966eae3a",
+			"salidas": [
+				{
+					"ruta": "salida/final-v2.mp4",
+					"sha256": "d4d34a8e9894858c946ebbd7bee75f256e2681dfd544ab9e212d7526cedd683c",
+					"bytes": 165211196
+				}
+			],
+			"terminado_en": "2026-12-26T02:13:10.501Z",
+			"tiempos_s": {
+				"validacion": 0.19,
+				"preparacion": 0.16,
+				"bundle": 2.79,
+				"navegador": 0.21,
+				"composicion": 0.3,
+				"video": 543.61,
+				"audio": 362.05,
+				"loudnorm": 4.78,
+				"mux": 1.44,
+				"medicion": 0.41,
+				"verificacion": 0.06
+			},
+			"duracion_proceso_s": 916.29,
+			"intentos": [
+				{
+					"tp_objetivo": -1.5,
+					"primera_pasada": {
+						"normalization_type": "dynamic",
+						"input_i": -17.33,
+						"input_tp": -0.97,
+						"input_lra": 2.3,
+						"input_thresh": -27.55,
+						"output_i": -14.75,
+						"output_tp": -1.5,
+						"output_lra": 1.7,
+						"output_thresh": -24.92,
+						"target_offset": 0.75
+					},
+					"segunda_pasada": {
+						"normalization_type": "dynamic",
+						"input_i": -17.33,
+						"input_tp": -0.97,
+						"input_lra": 2.3,
+						"input_thresh": -27.55,
+						"output_i": -14.22,
+						"output_tp": -1.5,
+						"output_lra": 1.8,
+						"output_thresh": -24.38,
+						"target_offset": 0.22
+					},
+					"final": {
+						"I": -14.2,
+						"LRA": 2,
+						"TP": -1.4
+					}
+				}
+			],
+			"cuadros": 2068
+		},
+		"qa-v2": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/salida/final-v2.mp4",
+					"sha256": "d4d34a8e9894858c946ebbd7bee75f256e2681dfd544ab9e212d7526cedd683c",
+					"bytes": 165211196
+				},
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/edicion-v2.json",
+					"sha256": "3b57df06f056adfe0356ed7ede894f8f5a00872e94dfce2dd87c8e611c2df7f9",
+					"bytes": 37770
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"borrador": false,
+				"tiempos": null,
+				"sincronia": "auto",
+				"ab": true
+			},
+			"parametros_sha256": "e08d328dd6c6027b794f30864740ebdb70a16e6d4e92a3f33a212289e7e4f592",
+			"salidas": [
+				{
+					"ruta": "qa/v2/hoja-01.jpg",
+					"sha256": "0a85a6db967872574d745691c1dc8ad5af0c781cb6c31f69bbb39f5fbe44c56c",
+					"bytes": 673045
+				},
+				{
+					"ruta": "qa/v2/hoja-02.jpg",
+					"sha256": "23061218641bdb3dbca8248dc4ba9d453530b72d0ee92ec70f9b7657c3cbe9db",
+					"bytes": 701876
+				},
+				{
+					"ruta": "qa/v2/hoja-03.jpg",
+					"sha256": "2b9ca27ca0ac2b22a6e2cb7bcf6c82bd3d9eb77b5f4dc8771b25a3d641a54120",
+					"bytes": 707284
+				},
+				{
+					"ruta": "qa/v2/hoja-04.jpg",
+					"sha256": "1c5200c49e21a72b3b7209fc8de757670bc5408d6b3650ff0990f482ad814954",
+					"bytes": 686592
+				},
+				{
+					"ruta": "qa/v2/hoja-05.jpg",
+					"sha256": "7ce8fc251e904a572ee2706a3d732eebabfb1077e91416e84847158d865802b3",
+					"bytes": 657012
+				},
+				{
+					"ruta": "qa/v2/hoja-06.jpg",
+					"sha256": "8d081c890b0d14e69ba941067c05c26b60391018351493111b24be3d18020c16",
+					"bytes": 670353
+				},
+				{
+					"ruta": "qa/v2/hoja-07.jpg",
+					"sha256": "bc208d5ea3bf4c49cb19064d9b56399e0d0ce82baf0fa3fe16e33b44a6d6ce3d",
+					"bytes": 632860
+				},
+				{
+					"ruta": "qa/v2/hoja-08.jpg",
+					"sha256": "2983a55ef4ad88efeadd12feec1e27460e439d67d5f157a9be80164292de9170",
+					"bytes": 615745
+				},
+				{
+					"ruta": "qa/v2/hoja-09.jpg",
+					"sha256": "dd379923182a0024f3db95dd4da5468de297374b5b115a5318d9b21e76d3cb0f",
+					"bytes": 91756
+				}
+			],
+			"terminado_en": "2026-12-26T02:13:37.468Z",
+			"tiempos_s": {
+				"verificacion": 0.06,
+				"stills": 15.3,
+				"sincronia": 1.34,
+				"ab": 0.01
+			},
+			"stills": 196
+		},
+		"render-v3": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/edicion-v3.json",
+					"sha256": "3b57df06f056adfe0356ed7ede894f8f5a00872e94dfce2dd87c8e611c2df7f9",
+					"bytes": 37770
+				},
+				{
+					"ruta": "public/p/2026-12-25-reel-room37-largo-c/base.mp4",
+					"sha256": "525f9f336969483f2cac04626e0b313168f46cda1a61821867e3a15c023fc171",
+					"bytes": 231265448
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"tipo": "final",
+				"composicion": "Reel",
+				"remotion": "4.0.532",
+				"codigo_sha256": "9e05349be0e44d3614ceb201c8b92dfeb03ee90552271c5d9c22220f0d2e9978",
+				"video": {
+					"codec": "h264",
+					"crf": 16,
+					"x264Preset": "medium",
+					"pixelFormat": "yuv420p",
+					"imageFormat": "jpeg",
+					"jpegQuality": 95,
+					"colorSpace": "bt709"
+				},
+				"audio": {
+					"muestreo": 48000,
+					"aac": "256k",
+					"wav": "pcm_s24le",
+					"loudnorm": {
+						"I": -14,
+						"TP": -1.5,
+						"LRA": 11
+					},
+					"tp_maximo": -1,
+					"tp_reintento": -2
+				}
+			},
+			"parametros_sha256": "9e482407bf6f6ec0a9d1142f7195802a5dc4be2e5d540d753cb25824966eae3a",
+			"salidas": [
+				{
+					"ruta": "salida/final-v3.mp4",
+					"sha256": "921ea46d26e96ac065a3cae92849cd62939aab7fa77ec6f1fdeff60e476b2be2",
+					"bytes": 165043759
+				}
+			],
+			"terminado_en": "2026-12-26T02:30:59.459Z",
+			"tiempos_s": {
+				"validacion": 0.09,
+				"preparacion": 0.08,
+				"bundle": 0.95,
+				"navegador": 0.31,
+				"composicion": 0.24,
+				"video": 383.22,
+				"audio": 269.94,
+				"loudnorm": 3.57,
+				"mux": 0.84,
+				"medicion": 0.29,
+				"verificacion": 0.04
+			},
+			"duracion_proceso_s": 659.83,
+			"intentos": [
+				{
+					"tp_objetivo": -1.5,
+					"primera_pasada": {
+						"normalization_type": "dynamic",
+						"input_i": -17.33,
+						"input_tp": -0.97,
+						"input_lra": 2.3,
+						"input_thresh": -27.55,
+						"output_i": -14.75,
+						"output_tp": -1.5,
+						"output_lra": 1.7,
+						"output_thresh": -24.92,
+						"target_offset": 0.75
+					},
+					"segunda_pasada": {
+						"normalization_type": "dynamic",
+						"input_i": -17.33,
+						"input_tp": -0.97,
+						"input_lra": 2.3,
+						"input_thresh": -27.55,
+						"output_i": -14.22,
+						"output_tp": -1.5,
+						"output_lra": 1.8,
+						"output_thresh": -24.38,
+						"target_offset": 0.22
+					},
+					"final": {
+						"I": -14.2,
+						"LRA": 2,
+						"TP": -1.4
+					}
+				}
+			],
+			"cuadros": 2068
+		},
+		"qa-v3": {
+			"estado": "terminada",
+			"entradas": [
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/salida/final-v3.mp4",
+					"sha256": "921ea46d26e96ac065a3cae92849cd62939aab7fa77ec6f1fdeff60e476b2be2",
+					"bytes": 165043759
+				},
+				{
+					"ruta": "proyectos/2026-12-25-reel-room37-largo-c/edicion-v3.json",
+					"sha256": "3b57df06f056adfe0356ed7ede894f8f5a00872e94dfce2dd87c8e611c2df7f9",
+					"bytes": 37770
+				}
+			],
+			"parametros": {
+				"version": 1,
+				"borrador": false,
+				"tiempos": null,
+				"sincronia": "auto",
+				"ab": true
+			},
+			"parametros_sha256": "e08d328dd6c6027b794f30864740ebdb70a16e6d4e92a3f33a212289e7e4f592",
+			"salidas": [
+				{
+					"ruta": "qa/v3/hoja-01.jpg",
+					"sha256": "b45ef8f5703c322cf9736219eaa17f3c99b8f0318d9dbe69831d22561d497fd2",
+					"bytes": 673697
+				},
+				{
+					"ruta": "qa/v3/hoja-02.jpg",
+					"sha256": "c355c78baa10ae45880d4294120b6aacf26cc2f0a3b23815b374f1951ff30950",
+					"bytes": 701354
+				},
+				{
+					"ruta": "qa/v3/hoja-03.jpg",
+					"sha256": "67d8332a3441639a18fe9a595b84cf412f5d20fc4e8f03e189bf3a475a40acf3",
+					"bytes": 706849
+				},
+				{
+					"ruta": "qa/v3/hoja-04.jpg",
+					"sha256": "d81d9e1bf88e0cfd66cd1ab6307dce8ab10df1eee06d44e66fe017ad33459362",
+					"bytes": 686603
+				},
+				{
+					"ruta": "qa/v3/hoja-05.jpg",
+					"sha256": "b9b97ba129057d8ddc2df0020861aa191ef36787fdfe7315ba2da0342a5e863d",
+					"bytes": 660195
+				},
+				{
+					"ruta": "qa/v3/hoja-06.jpg",
+					"sha256": "6e70413d1dab994cc729d59157d4d6e7b82bd9fceb458566b280e4327736301d",
+					"bytes": 670101
+				},
+				{
+					"ruta": "qa/v3/hoja-07.jpg",
+					"sha256": "38f179e2e61597f1fc8157c91f459092ee98c53decf849ae4c48f3ef75f04aec",
+					"bytes": 636345
+				},
+				{
+					"ruta": "qa/v3/hoja-08.jpg",
+					"sha256": "2b91a8c9456fc3d215bc3c037770deaee27b594f9eefdcedbe60927072796899",
+					"bytes": 617980
+				},
+				{
+					"ruta": "qa/v3/hoja-09.jpg",
+					"sha256": "00f58f370333226dbdc727b5c7800b85f39cc4b13b76e06bf6a338b03d8f0378",
+					"bytes": 92036
+				}
+			],
+			"terminado_en": "2026-12-26T02:31:19.375Z",
+			"tiempos_s": {
+				"verificacion": 0.04,
+				"stills": 10.71,
+				"sincronia": 0.85,
+				"ab": 0
+			},
+			"stills": 196
+		}
+	},
+	"sondeo": {
+		"ruta": "proyectos/2026-12-25-reel-room37-largo-c/premontaje.mp4",
+		"duracion": 72.2,
+		"video": {
+			"indice": 0,
+			"codec": "h264",
+			"ancho": 1080,
+			"alto": 1920,
+			"rotacion": 0,
+			"anchoVisible": 1080,
+			"altoVisible": 1920,
+			"fpsReal": 30,
+			"fpsNominal": 30,
+			"rFrameRate": "30/1",
+			"avgFrameRate": "30/1",
+			"vfr": false,
+			"colorTransfer": null,
+			"colorPrimaries": null,
+			"colorSpace": "bt709",
+			"pixFmt": "yuv420p",
+			"hdr": false,
+			"duracion": 72.2,
+			"cuadros": 2166
+		},
+		"audio": {
+			"indice": 1,
+			"codec": "aac",
+			"sampleRate": 48000,
+			"canales": 2,
+			"duracion": 72.2
+		},
+		"creationTime": null,
+		"creationTimeLocal": null
+	}
+}

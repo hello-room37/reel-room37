@@ -1,0 +1,2899 @@
+{
+	"version": 1,
+	"slug": "2026-12-25-reel-room37-largo-c",
+	"actualizado_en": "2026-12-26T02:31:19.307Z",
+	"versiones": {
+		"2": {
+			"secciones": {
+				"render": {
+					"titulo": "Render final",
+					"generado_en": "2026-12-26T02:13:10.504Z",
+					"checks": [
+						{
+							"id": "render.loudness",
+							"nombre": "Loudness integrada del MP4 final",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "-14.2 LUFS",
+							"criterio": "-14 ±1 LUFS",
+							"n": null,
+							"fuente": "ffmpeg ebur128=peak=true sobre salida/final-v2.mp4"
+						},
+						{
+							"id": "render.pico",
+							"nombre": "Pico real (true peak) del MP4 final",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "-1.4 dBTP",
+							"criterio": "≤ -1 dBTP",
+							"n": null,
+							"fuente": "ffmpeg ebur128=peak=true sobre salida/final-v2.mp4"
+						}
+					],
+					"tiempos_s": {
+						"validacion": 0.19,
+						"preparacion": 0.16,
+						"bundle": 2.79,
+						"navegador": 0.21,
+						"composicion": 0.3,
+						"video": 543.61,
+						"audio": 362.05,
+						"loudnorm": 4.78,
+						"mux": 1.44,
+						"medicion": 0.41,
+						"verificacion": 0.06
+					},
+					"detalle": [
+						"Salida: salida/final-v2.mp4 (165.2 MB, 2068 cuadros, 68.9333 s).",
+						"Loudness: 1ª pasada midió I -17.33 LUFS, pico -0.97 dBTP, LRA 2.3 LU; loudnorm aplicó en modo dynamic (objetivo I -14, TP -1.5, LRA 11). MP4 final: I -14.2 LUFS, LRA 2 LU, pico real -1.4 dBTP."
+					]
+				},
+				"qa": {
+					"titulo": "QA del MP4 final",
+					"generado_en": "2026-12-26T02:13:35.955Z",
+					"checks": [
+						{
+							"id": "qa.formato",
+							"nombre": "Formato del MP4",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "1440×2560 · 30/1 · h264 yuv420p · aac 48000 Hz",
+							"criterio": "1440×2560, 30/1, h264 yuv420p, AAC 48 kHz, sin rotación",
+							"n": null,
+							"fuente": "ffprobe de salida/final-v2.mp4"
+						},
+						{
+							"id": "qa.cuadros",
+							"nombre": "Cuadros = round(duracion_s × 30)",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": 2068,
+							"criterio": "= 2068",
+							"n": null,
+							"fuente": "ffprobe de salida/final-v2.mp4 (nb_frames)"
+						},
+						{
+							"id": "qa.audio_video",
+							"nombre": "Audio vs video",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "0 cuadros (68.933 s vs 68.933 s)",
+							"criterio": "±1 cuadro",
+							"n": null,
+							"fuente": "ffprobe de salida/final-v2.mp4 (duración de cada pista)"
+						}
+					],
+					"tiempos_s": {
+						"verificacion": 0.06,
+						"stills": 15.3
+					},
+					"detalle": [
+						"Video: salida/final-v2.mp4 (1440×2560, 2068 cuadros).",
+						"Stills: 196 (inicio y mitad de cada subtítulo) en proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills; hojas de contacto: proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-01.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-02.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-03.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-04.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-05.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-06.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-07.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-08.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-09.jpg."
+					],
+					"datos": {
+						"verificacion": {
+							"ancho": 1440,
+							"alto": 2560,
+							"r_frame_rate": "30/1",
+							"codec_video": "h264",
+							"pix_fmt": "yuv420p",
+							"cuadros": 2068,
+							"cuadros_esperados": 2068,
+							"duracion_video_s": 68.933333,
+							"duracion_audio_s": 68.933333,
+							"codec_audio": "aac",
+							"muestreo_audio": 48000,
+							"dif_cuadros_audio_video": 0
+						},
+						"stills": [
+							{
+								"cuadro": 5,
+								"etiqueta": "s1 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000005.jpg"
+							},
+							{
+								"cuadro": 13,
+								"etiqueta": "s1 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000013.jpg"
+							},
+							{
+								"cuadro": 22,
+								"etiqueta": "s2 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000022.jpg"
+							},
+							{
+								"cuadro": 35,
+								"etiqueta": "s2 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000035.jpg"
+							},
+							{
+								"cuadro": 49,
+								"etiqueta": "s3 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000049.jpg"
+							},
+							{
+								"cuadro": 57,
+								"etiqueta": "s3 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000057.jpg"
+							},
+							{
+								"cuadro": 65,
+								"etiqueta": "s4 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000065.jpg"
+							},
+							{
+								"cuadro": 74,
+								"etiqueta": "s4 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000074.jpg"
+							},
+							{
+								"cuadro": 82,
+								"etiqueta": "s5 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000082.jpg"
+							},
+							{
+								"cuadro": 90,
+								"etiqueta": "s5 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000090.jpg"
+							},
+							{
+								"cuadro": 100,
+								"etiqueta": "s6 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000100.jpg"
+							},
+							{
+								"cuadro": 107,
+								"etiqueta": "s6 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000107.jpg"
+							},
+							{
+								"cuadro": 114,
+								"etiqueta": "s7 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000114.jpg"
+							},
+							{
+								"cuadro": 126,
+								"etiqueta": "s7 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000126.jpg"
+							},
+							{
+								"cuadro": 137,
+								"etiqueta": "s8 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000137.jpg"
+							},
+							{
+								"cuadro": 151,
+								"etiqueta": "s8 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000151.jpg"
+							},
+							{
+								"cuadro": 164,
+								"etiqueta": "s9 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000164.jpg"
+							},
+							{
+								"cuadro": 179,
+								"etiqueta": "s9 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000179.jpg"
+							},
+							{
+								"cuadro": 193,
+								"etiqueta": "s10 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000193.jpg"
+							},
+							{
+								"cuadro": 200,
+								"etiqueta": "s10 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000200.jpg"
+							},
+							{
+								"cuadro": 207,
+								"etiqueta": "s11 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000207.jpg"
+							},
+							{
+								"cuadro": 216,
+								"etiqueta": "s11 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000216.jpg"
+							},
+							{
+								"cuadro": 228,
+								"etiqueta": "s12 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000228.jpg"
+							},
+							{
+								"cuadro": 237,
+								"etiqueta": "s12 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000237.jpg"
+							},
+							{
+								"cuadro": 247,
+								"etiqueta": "s13 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000247.jpg"
+							},
+							{
+								"cuadro": 257,
+								"etiqueta": "s13 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000257.jpg"
+							},
+							{
+								"cuadro": 266,
+								"etiqueta": "s14 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000266.jpg"
+							},
+							{
+								"cuadro": 275,
+								"etiqueta": "s14 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000275.jpg"
+							},
+							{
+								"cuadro": 284,
+								"etiqueta": "s15 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000284.jpg"
+							},
+							{
+								"cuadro": 290,
+								"etiqueta": "s15 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000290.jpg"
+							},
+							{
+								"cuadro": 296,
+								"etiqueta": "s16 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000296.jpg"
+							},
+							{
+								"cuadro": 310,
+								"etiqueta": "s16 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000310.jpg"
+							},
+							{
+								"cuadro": 323,
+								"etiqueta": "s17 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000323.jpg"
+							},
+							{
+								"cuadro": 341,
+								"etiqueta": "s17 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000341.jpg"
+							},
+							{
+								"cuadro": 359,
+								"etiqueta": "s18 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000359.jpg"
+							},
+							{
+								"cuadro": 369,
+								"etiqueta": "s18 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000369.jpg"
+							},
+							{
+								"cuadro": 384,
+								"etiqueta": "s19 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000384.jpg"
+							},
+							{
+								"cuadro": 393,
+								"etiqueta": "s19 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000393.jpg"
+							},
+							{
+								"cuadro": 401,
+								"etiqueta": "s20 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000401.jpg"
+							},
+							{
+								"cuadro": 411,
+								"etiqueta": "s20 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000411.jpg"
+							},
+							{
+								"cuadro": 420,
+								"etiqueta": "s21 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000420.jpg"
+							},
+							{
+								"cuadro": 426,
+								"etiqueta": "s21 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000426.jpg"
+							},
+							{
+								"cuadro": 432,
+								"etiqueta": "s22 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000432.jpg"
+							},
+							{
+								"cuadro": 443,
+								"etiqueta": "s22 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000443.jpg"
+							},
+							{
+								"cuadro": 457,
+								"etiqueta": "s23 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000457.jpg"
+							},
+							{
+								"cuadro": 468,
+								"etiqueta": "s23 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000468.jpg"
+							},
+							{
+								"cuadro": 480,
+								"etiqueta": "s24 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000480.jpg"
+							},
+							{
+								"cuadro": 488,
+								"etiqueta": "s24 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000488.jpg"
+							},
+							{
+								"cuadro": 499,
+								"etiqueta": "s25 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000499.jpg"
+							},
+							{
+								"cuadro": 506,
+								"etiqueta": "s25 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000506.jpg"
+							},
+							{
+								"cuadro": 514,
+								"etiqueta": "s26 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000514.jpg"
+							},
+							{
+								"cuadro": 521,
+								"etiqueta": "s26 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000521.jpg"
+							},
+							{
+								"cuadro": 529,
+								"etiqueta": "s27 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000529.jpg"
+							},
+							{
+								"cuadro": 535,
+								"etiqueta": "s27 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000535.jpg"
+							},
+							{
+								"cuadro": 541,
+								"etiqueta": "s28 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000541.jpg"
+							},
+							{
+								"cuadro": 555,
+								"etiqueta": "s28 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000555.jpg"
+							},
+							{
+								"cuadro": 572,
+								"etiqueta": "s29 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000572.jpg"
+							},
+							{
+								"cuadro": 580,
+								"etiqueta": "s29 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000580.jpg"
+							},
+							{
+								"cuadro": 587,
+								"etiqueta": "s30 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000587.jpg"
+							},
+							{
+								"cuadro": 596,
+								"etiqueta": "s30 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000596.jpg"
+							},
+							{
+								"cuadro": 607,
+								"etiqueta": "s31 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000607.jpg"
+							},
+							{
+								"cuadro": 620,
+								"etiqueta": "s31 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000620.jpg"
+							},
+							{
+								"cuadro": 634,
+								"etiqueta": "s32 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000634.jpg"
+							},
+							{
+								"cuadro": 645,
+								"etiqueta": "s32 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000645.jpg"
+							},
+							{
+								"cuadro": 657,
+								"etiqueta": "s33 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000657.jpg"
+							},
+							{
+								"cuadro": 662,
+								"etiqueta": "s33 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000662.jpg"
+							},
+							{
+								"cuadro": 667,
+								"etiqueta": "s34 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000667.jpg"
+							},
+							{
+								"cuadro": 676,
+								"etiqueta": "s34 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000676.jpg"
+							},
+							{
+								"cuadro": 685,
+								"etiqueta": "s35 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000685.jpg"
+							},
+							{
+								"cuadro": 696,
+								"etiqueta": "s35 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000696.jpg"
+							},
+							{
+								"cuadro": 707,
+								"etiqueta": "s36 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000707.jpg"
+							},
+							{
+								"cuadro": 715,
+								"etiqueta": "s36 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000715.jpg"
+							},
+							{
+								"cuadro": 722,
+								"etiqueta": "s37 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000722.jpg"
+							},
+							{
+								"cuadro": 727,
+								"etiqueta": "s37 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000727.jpg"
+							},
+							{
+								"cuadro": 735,
+								"etiqueta": "s38 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000735.jpg"
+							},
+							{
+								"cuadro": 741,
+								"etiqueta": "s38 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000741.jpg"
+							},
+							{
+								"cuadro": 748,
+								"etiqueta": "s39 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000748.jpg"
+							},
+							{
+								"cuadro": 758,
+								"etiqueta": "s39 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000758.jpg"
+							},
+							{
+								"cuadro": 768,
+								"etiqueta": "s40 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000768.jpg"
+							},
+							{
+								"cuadro": 783,
+								"etiqueta": "s40 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000783.jpg"
+							},
+							{
+								"cuadro": 797,
+								"etiqueta": "s41 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000797.jpg"
+							},
+							{
+								"cuadro": 808,
+								"etiqueta": "s41 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000808.jpg"
+							},
+							{
+								"cuadro": 818,
+								"etiqueta": "s42 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000818.jpg"
+							},
+							{
+								"cuadro": 821,
+								"etiqueta": "s42 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000821.jpg"
+							},
+							{
+								"cuadro": 824,
+								"etiqueta": "s43 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000824.jpg"
+							},
+							{
+								"cuadro": 835,
+								"etiqueta": "s43 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000835.jpg"
+							},
+							{
+								"cuadro": 848,
+								"etiqueta": "s44 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000848.jpg"
+							},
+							{
+								"cuadro": 854,
+								"etiqueta": "s44 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000854.jpg"
+							},
+							{
+								"cuadro": 865,
+								"etiqueta": "s45 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000865.jpg"
+							},
+							{
+								"cuadro": 882,
+								"etiqueta": "s45 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000882.jpg"
+							},
+							{
+								"cuadro": 899,
+								"etiqueta": "s46 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000899.jpg"
+							},
+							{
+								"cuadro": 910,
+								"etiqueta": "s46 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000910.jpg"
+							},
+							{
+								"cuadro": 920,
+								"etiqueta": "s47 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000920.jpg"
+							},
+							{
+								"cuadro": 930,
+								"etiqueta": "s47 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000930.jpg"
+							},
+							{
+								"cuadro": 944,
+								"etiqueta": "s48 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000944.jpg"
+							},
+							{
+								"cuadro": 956,
+								"etiqueta": "s48 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000956.jpg"
+							},
+							{
+								"cuadro": 967,
+								"etiqueta": "s49 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000967.jpg"
+							},
+							{
+								"cuadro": 975,
+								"etiqueta": "s49 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000975.jpg"
+							},
+							{
+								"cuadro": 983,
+								"etiqueta": "s50 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000983.jpg"
+							},
+							{
+								"cuadro": 990,
+								"etiqueta": "s50 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000990.jpg"
+							},
+							{
+								"cuadro": 996,
+								"etiqueta": "s51 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c000996.jpg"
+							},
+							{
+								"cuadro": 1008,
+								"etiqueta": "s51 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001008.jpg"
+							},
+							{
+								"cuadro": 1022,
+								"etiqueta": "s52 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001022.jpg"
+							},
+							{
+								"cuadro": 1037,
+								"etiqueta": "s52 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001037.jpg"
+							},
+							{
+								"cuadro": 1052,
+								"etiqueta": "s53 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001052.jpg"
+							},
+							{
+								"cuadro": 1066,
+								"etiqueta": "s53 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001066.jpg"
+							},
+							{
+								"cuadro": 1080,
+								"etiqueta": "s54 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001080.jpg"
+							},
+							{
+								"cuadro": 1092,
+								"etiqueta": "s54 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001092.jpg"
+							},
+							{
+								"cuadro": 1104,
+								"etiqueta": "s55 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001104.jpg"
+							},
+							{
+								"cuadro": 1113,
+								"etiqueta": "s55 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001113.jpg"
+							},
+							{
+								"cuadro": 1122,
+								"etiqueta": "s56 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001122.jpg"
+							},
+							{
+								"cuadro": 1131,
+								"etiqueta": "s56 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001131.jpg"
+							},
+							{
+								"cuadro": 1140,
+								"etiqueta": "s57 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001140.jpg"
+							},
+							{
+								"cuadro": 1152,
+								"etiqueta": "s57 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001152.jpg"
+							},
+							{
+								"cuadro": 1167,
+								"etiqueta": "s58 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001167.jpg"
+							},
+							{
+								"cuadro": 1178,
+								"etiqueta": "s58 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001178.jpg"
+							},
+							{
+								"cuadro": 1189,
+								"etiqueta": "s59 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001189.jpg"
+							},
+							{
+								"cuadro": 1202,
+								"etiqueta": "s59 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001202.jpg"
+							},
+							{
+								"cuadro": 1217,
+								"etiqueta": "s60 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001217.jpg"
+							},
+							{
+								"cuadro": 1225,
+								"etiqueta": "s60 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001225.jpg"
+							},
+							{
+								"cuadro": 1232,
+								"etiqueta": "s61 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001232.jpg"
+							},
+							{
+								"cuadro": 1248,
+								"etiqueta": "s61 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001248.jpg"
+							},
+							{
+								"cuadro": 1264,
+								"etiqueta": "s62 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001264.jpg"
+							},
+							{
+								"cuadro": 1273,
+								"etiqueta": "s62 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001273.jpg"
+							},
+							{
+								"cuadro": 1282,
+								"etiqueta": "s63 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001282.jpg"
+							},
+							{
+								"cuadro": 1295,
+								"etiqueta": "s63 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001295.jpg"
+							},
+							{
+								"cuadro": 1309,
+								"etiqueta": "s64 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001309.jpg"
+							},
+							{
+								"cuadro": 1323,
+								"etiqueta": "s64 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001323.jpg"
+							},
+							{
+								"cuadro": 1337,
+								"etiqueta": "s65 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001337.jpg"
+							},
+							{
+								"cuadro": 1345,
+								"etiqueta": "s65 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001345.jpg"
+							},
+							{
+								"cuadro": 1354,
+								"etiqueta": "s66 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001354.jpg"
+							},
+							{
+								"cuadro": 1359,
+								"etiqueta": "s66 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001359.jpg"
+							},
+							{
+								"cuadro": 1365,
+								"etiqueta": "s67 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001365.jpg"
+							},
+							{
+								"cuadro": 1376,
+								"etiqueta": "s67 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001376.jpg"
+							},
+							{
+								"cuadro": 1390,
+								"etiqueta": "s68 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001390.jpg"
+							},
+							{
+								"cuadro": 1398,
+								"etiqueta": "s68 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001398.jpg"
+							},
+							{
+								"cuadro": 1406,
+								"etiqueta": "s69 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001406.jpg"
+							},
+							{
+								"cuadro": 1416,
+								"etiqueta": "s69 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001416.jpg"
+							},
+							{
+								"cuadro": 1429,
+								"etiqueta": "s70 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001429.jpg"
+							},
+							{
+								"cuadro": 1442,
+								"etiqueta": "s70 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001442.jpg"
+							},
+							{
+								"cuadro": 1454,
+								"etiqueta": "s71 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001454.jpg"
+							},
+							{
+								"cuadro": 1464,
+								"etiqueta": "s71 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001464.jpg"
+							},
+							{
+								"cuadro": 1474,
+								"etiqueta": "s72 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001474.jpg"
+							},
+							{
+								"cuadro": 1484,
+								"etiqueta": "s72 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001484.jpg"
+							},
+							{
+								"cuadro": 1495,
+								"etiqueta": "s73 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001495.jpg"
+							},
+							{
+								"cuadro": 1500,
+								"etiqueta": "s73 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001500.jpg"
+							},
+							{
+								"cuadro": 1505,
+								"etiqueta": "s74 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001505.jpg"
+							},
+							{
+								"cuadro": 1516,
+								"etiqueta": "s74 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001516.jpg"
+							},
+							{
+								"cuadro": 1527,
+								"etiqueta": "s75 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001527.jpg"
+							},
+							{
+								"cuadro": 1537,
+								"etiqueta": "s75 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001537.jpg"
+							},
+							{
+								"cuadro": 1547,
+								"etiqueta": "s76 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001547.jpg"
+							},
+							{
+								"cuadro": 1557,
+								"etiqueta": "s76 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001557.jpg"
+							},
+							{
+								"cuadro": 1570,
+								"etiqueta": "s77 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001570.jpg"
+							},
+							{
+								"cuadro": 1577,
+								"etiqueta": "s77 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001577.jpg"
+							},
+							{
+								"cuadro": 1584,
+								"etiqueta": "s78 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001584.jpg"
+							},
+							{
+								"cuadro": 1598,
+								"etiqueta": "s78 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001598.jpg"
+							},
+							{
+								"cuadro": 1614,
+								"etiqueta": "s79 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001614.jpg"
+							},
+							{
+								"cuadro": 1623,
+								"etiqueta": "s79 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001623.jpg"
+							},
+							{
+								"cuadro": 1631,
+								"etiqueta": "s80 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001631.jpg"
+							},
+							{
+								"cuadro": 1637,
+								"etiqueta": "s80 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001637.jpg"
+							},
+							{
+								"cuadro": 1642,
+								"etiqueta": "s81 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001642.jpg"
+							},
+							{
+								"cuadro": 1652,
+								"etiqueta": "s81 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001652.jpg"
+							},
+							{
+								"cuadro": 1661,
+								"etiqueta": "s82 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001661.jpg"
+							},
+							{
+								"cuadro": 1667,
+								"etiqueta": "s82 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001667.jpg"
+							},
+							{
+								"cuadro": 1672,
+								"etiqueta": "s83 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001672.jpg"
+							},
+							{
+								"cuadro": 1683,
+								"etiqueta": "s83 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001683.jpg"
+							},
+							{
+								"cuadro": 1699,
+								"etiqueta": "s84 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001699.jpg"
+							},
+							{
+								"cuadro": 1710,
+								"etiqueta": "s84 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001710.jpg"
+							},
+							{
+								"cuadro": 1721,
+								"etiqueta": "s85 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001721.jpg"
+							},
+							{
+								"cuadro": 1734,
+								"etiqueta": "s85 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001734.jpg"
+							},
+							{
+								"cuadro": 1747,
+								"etiqueta": "s86 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001747.jpg"
+							},
+							{
+								"cuadro": 1760,
+								"etiqueta": "s86 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001760.jpg"
+							},
+							{
+								"cuadro": 1772,
+								"etiqueta": "s87 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001772.jpg"
+							},
+							{
+								"cuadro": 1783,
+								"etiqueta": "s87 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001783.jpg"
+							},
+							{
+								"cuadro": 1794,
+								"etiqueta": "s88 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001794.jpg"
+							},
+							{
+								"cuadro": 1810,
+								"etiqueta": "s88 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001810.jpg"
+							},
+							{
+								"cuadro": 1827,
+								"etiqueta": "s89 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001827.jpg"
+							},
+							{
+								"cuadro": 1835,
+								"etiqueta": "s89 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001835.jpg"
+							},
+							{
+								"cuadro": 1842,
+								"etiqueta": "s90 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001842.jpg"
+							},
+							{
+								"cuadro": 1853,
+								"etiqueta": "s90 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001853.jpg"
+							},
+							{
+								"cuadro": 1867,
+								"etiqueta": "s91 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001867.jpg"
+							},
+							{
+								"cuadro": 1878,
+								"etiqueta": "s91 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001878.jpg"
+							},
+							{
+								"cuadro": 1890,
+								"etiqueta": "s92 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001890.jpg"
+							},
+							{
+								"cuadro": 1896,
+								"etiqueta": "s92 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001896.jpg"
+							},
+							{
+								"cuadro": 1901,
+								"etiqueta": "s93 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001901.jpg"
+							},
+							{
+								"cuadro": 1910,
+								"etiqueta": "s93 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001910.jpg"
+							},
+							{
+								"cuadro": 1919,
+								"etiqueta": "s94 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001919.jpg"
+							},
+							{
+								"cuadro": 1925,
+								"etiqueta": "s94 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001925.jpg"
+							},
+							{
+								"cuadro": 1930,
+								"etiqueta": "s95 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001930.jpg"
+							},
+							{
+								"cuadro": 1937,
+								"etiqueta": "s95 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001937.jpg"
+							},
+							{
+								"cuadro": 1945,
+								"etiqueta": "s96 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001945.jpg"
+							},
+							{
+								"cuadro": 1953,
+								"etiqueta": "s96 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001953.jpg"
+							},
+							{
+								"cuadro": 1964,
+								"etiqueta": "s97 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001964.jpg"
+							},
+							{
+								"cuadro": 1971,
+								"etiqueta": "s97 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001971.jpg"
+							},
+							{
+								"cuadro": 1977,
+								"etiqueta": "s98 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001977.jpg"
+							},
+							{
+								"cuadro": 1990,
+								"etiqueta": "s98 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v2/stills/c001990.jpg"
+							}
+						],
+						"hojas": [
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-01.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-02.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-03.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-04.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-05.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-06.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-07.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-08.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v2/hoja-09.jpg"
+						]
+					}
+				},
+				"sincronia": {
+					"titulo": "Sincronía de subtítulos",
+					"generado_en": "2026-12-26T02:13:37.300Z",
+					"checks": [
+						{
+							"id": "sincronia.consenso",
+							"nombre": "Sincronía de subtítulos (verdad de consenso)",
+							"nivel": "estetico",
+							"estado": "PASA",
+							"valor": "p50 9.6 ms · p95 18.2 ms",
+							"criterio": "p50 ≤ 25 ms y p95 ≤ 45 ms (N ≥ 10)",
+							"n": 25,
+							"fuente": "audio del crudo (audio16k.wav) pasado a la base con sus tramos; consenso: fin de pausa de silencedetect (n=-35dB, d=0.25 s) que coincide a ±25 ms con el arranque por flujo espectral (aspectralstats flux, Hann 256 muestras a 16 kHz, +20 dB sobre la mediana de la pausa)"
+						}
+					],
+					"detalle": [
+						"Fuente: audio del crudo (audio16k.wav) pasado a la base con sus tramos (proyectos/2026-12-25-reel-room37-largo-c/audio16k.wav, 72.2 s). Pausas ≥ 0.25 s: 32; arranques: 31; con consenso: 28; emparejados (N): 25.",
+						"Error = desde del subtítulo − arranque. p50 |error| 9.6 ms, p95 18.2 ms, mediana con signo 3.6 ms, dentro de -67…+45 ms: 100 %.",
+						"Excluidos: 3: silencedetect y el flujo no coinciden a ±25 ms · 3: el subtítulo más cercano no empieza con la primera palabra tras la pausa.",
+						"Peores: s70 \"tu\" 19.8 ms (arranque 47.614 s) · s36 \"pero\" 18.3 ms (arranque 23.548 s) · s23 \"pero\" 17.9 ms (arranque 15.215 s) · s89 \"Si\" 17.7 ms (arranque 60.882 s) · s65 \"y\" -15.1 ms (arranque 44.582 s).",
+						"Diagnóstico (no cuenta): con el audio de la base salen N = 12, p50 11.6 ms, p95 18.1 ms (15 pausas ≥ 0.25 s, 15 con consenso).",
+						"La re-transcripción solo alerta; la aprobación final de la sincronía es tu veredicto en el lado a lado."
+					],
+					"datos": {
+						"fuente": "original",
+						"N": 25,
+						"p50_ms": 9.6,
+						"p95_ms": 18.2,
+						"mediana_error_ms": 3.6,
+						"dentro_pct": 100,
+						"pausas": 32,
+						"arranques": 31,
+						"consenso": 28,
+						"excluidos": {
+							"sinConsenso": 3,
+							"enCorte": 0,
+							"sinPalabra": 0,
+							"palabraRepetida": 0,
+							"noEmpieza": 3
+						},
+						"pares": [
+							{
+								"subtitulo": "s3",
+								"palabra": "pero",
+								"arranque_s": 1.622,
+								"arranque_ref_s": 1.622,
+								"flujo_ref_s": 1.636,
+								"desde_s": 1.6333,
+								"error_ms": 11.6,
+								"error_palabra_ms": 8.3,
+								"error_cuadro_ms": 11.6
+							},
+							{
+								"subtitulo": "s6",
+								"palabra": "Ya",
+								"arranque_s": 3.343,
+								"arranque_ref_s": 3.743,
+								"flujo_ref_s": 3.748,
+								"desde_s": 3.3333,
+								"error_ms": -9.6,
+								"error_palabra_ms": 0.1,
+								"error_cuadro_ms": -9.6
+							},
+							{
+								"subtitulo": "s12",
+								"palabra": "Y",
+								"arranque_s": 7.611,
+								"arranque_ref_s": 8.244,
+								"flujo_ref_s": 8.25,
+								"desde_s": 7.6,
+								"error_ms": -10.7,
+								"error_palabra_ms": 2.3,
+								"error_cuadro_ms": -10.7
+							},
+							{
+								"subtitulo": "s19",
+								"palabra": "Rediseñaste",
+								"arranque_s": 12.788,
+								"arranque_ref_s": 13.522,
+								"flujo_ref_s": 13.538,
+								"desde_s": 12.8,
+								"error_ms": 11.6,
+								"error_palabra_ms": 2.6,
+								"error_cuadro_ms": 11.6
+							},
+							{
+								"subtitulo": "s23",
+								"palabra": "pero",
+								"arranque_s": 15.215,
+								"arranque_ref_s": 16.049,
+								"flujo_ref_s": 16.068,
+								"desde_s": 15.2333,
+								"error_ms": 17.9,
+								"error_palabra_ms": 16.6,
+								"error_cuadro_ms": 17.9
+							},
+							{
+								"subtitulo": "s29",
+								"palabra": "y",
+								"arranque_s": 19.071,
+								"arranque_ref_s": 20.137,
+								"flujo_ref_s": 20.15,
+								"desde_s": 19.0667,
+								"error_ms": -3.9,
+								"error_palabra_ms": 3.4,
+								"error_cuadro_ms": -4
+							},
+							{
+								"subtitulo": "s31",
+								"palabra": "Pero",
+								"arranque_s": 20.238,
+								"arranque_ref_s": 21.538,
+								"flujo_ref_s": 21.548,
+								"desde_s": 20.2333,
+								"error_ms": -5,
+								"error_palabra_ms": 0.8,
+								"error_cuadro_ms": -4.9
+							},
+							{
+								"subtitulo": "s33",
+								"palabra": "Ninguna",
+								"arranque_s": 21.914,
+								"arranque_ref_s": 23.681,
+								"flujo_ref_s": 23.688,
+								"desde_s": 21.9,
+								"error_ms": -14.2,
+								"error_palabra_ms": 1.8,
+								"error_cuadro_ms": -14.2
+							},
+							{
+								"subtitulo": "s36",
+								"palabra": "pero",
+								"arranque_s": 23.548,
+								"arranque_ref_s": 25.315,
+								"flujo_ref_s": 25.328,
+								"desde_s": 23.5667,
+								"error_ms": 18.3,
+								"error_palabra_ms": 6.6,
+								"error_cuadro_ms": 18.3
+							},
+							{
+								"subtitulo": "s38",
+								"palabra": "Piensa",
+								"arranque_s": 24.496,
+								"arranque_ref_s": 26.563,
+								"flujo_ref_s": 26.568,
+								"desde_s": 24.5,
+								"error_ms": 3.6,
+								"error_palabra_ms": 0.6,
+								"error_cuadro_ms": 3.6
+							},
+							{
+								"subtitulo": "s41",
+								"palabra": "No",
+								"arranque_s": 26.558,
+								"arranque_ref_s": 28.624,
+								"flujo_ref_s": 28.63,
+								"desde_s": 26.5667,
+								"error_ms": 9.1,
+								"error_palabra_ms": 0.4,
+								"error_cuadro_ms": 9.1
+							},
+							{
+								"subtitulo": "s44",
+								"palabra": "Primero",
+								"arranque_s": 28.255,
+								"arranque_ref_s": 30.488,
+								"flujo_ref_s": 30.506,
+								"desde_s": 28.2667,
+								"error_ms": 11.8,
+								"error_palabra_ms": 3.1,
+								"error_cuadro_ms": 11.7
+							},
+							{
+								"subtitulo": "s48",
+								"palabra": "En",
+								"arranque_s": 31.47,
+								"arranque_ref_s": 33.936,
+								"flujo_ref_s": 33.942,
+								"desde_s": 31.4667,
+								"error_ms": -3,
+								"error_palabra_ms": 1.3,
+								"error_cuadro_ms": -3
+							},
+							{
+								"subtitulo": "s58",
+								"palabra": "Y",
+								"arranque_s": 38.896,
+								"arranque_ref_s": 41.83,
+								"flujo_ref_s": 41.84,
+								"desde_s": 38.9,
+								"error_ms": 3.7,
+								"error_palabra_ms": 2.7,
+								"error_cuadro_ms": 3.7
+							},
+							{
+								"subtitulo": "s60",
+								"palabra": "Uno:",
+								"arranque_s": 40.552,
+								"arranque_ref_s": 43.918,
+								"flujo_ref_s": 43.922,
+								"desde_s": 40.5667,
+								"error_ms": 14.9,
+								"error_palabra_ms": 0.2,
+								"error_cuadro_ms": 14.9
+							},
+							{
+								"subtitulo": "s62",
+								"palabra": "Entendemos",
+								"arranque_s": 42.122,
+								"arranque_ref_s": 45.488,
+								"flujo_ref_s": 45.496,
+								"desde_s": 42.1333,
+								"error_ms": 11.7,
+								"error_palabra_ms": 0.4,
+								"error_cuadro_ms": 11.7
+							},
+							{
+								"subtitulo": "s65",
+								"palabra": "y",
+								"arranque_s": 44.582,
+								"arranque_ref_s": 47.948,
+								"flujo_ref_s": 47.956,
+								"desde_s": 44.5667,
+								"error_ms": -15.1,
+								"error_palabra_ms": 1.2,
+								"error_cuadro_ms": -15.1
+							},
+							{
+								"subtitulo": "s68",
+								"palabra": "Dos:",
+								"arranque_s": 46.337,
+								"arranque_ref_s": 50.171,
+								"flujo_ref_s": 50.192,
+								"desde_s": 46.3333,
+								"error_ms": -4.1,
+								"error_palabra_ms": 1.6,
+								"error_cuadro_ms": -4
+							},
+							{
+								"subtitulo": "s70",
+								"palabra": "tu",
+								"arranque_s": 47.614,
+								"arranque_ref_s": 51.68,
+								"flujo_ref_s": 51.702,
+								"desde_s": 47.6333,
+								"error_ms": 19.8,
+								"error_palabra_ms": 17.5,
+								"error_cuadro_ms": 19.8
+							},
+							{
+								"subtitulo": "s77",
+								"palabra": "Tres:",
+								"arranque_s": 52.332,
+								"arranque_ref_s": 56.799,
+								"flujo_ref_s": 56.816,
+								"desde_s": 52.3333,
+								"error_ms": 1.3,
+								"error_palabra_ms": 7,
+								"error_cuadro_ms": 1.3
+							},
+							{
+								"subtitulo": "s79",
+								"palabra": "Ponemos",
+								"arranque_s": 53.809,
+								"arranque_ref_s": 58.443,
+								"flujo_ref_s": 58.458,
+								"desde_s": 53.8,
+								"error_ms": -9.2,
+								"error_palabra_ms": 1.8,
+								"error_cuadro_ms": -9.2
+							},
+							{
+								"subtitulo": "s84",
+								"palabra": "Así",
+								"arranque_s": 56.638,
+								"arranque_ref_s": 61.538,
+								"flujo_ref_s": 61.542,
+								"desde_s": 56.6333,
+								"error_ms": -4.3,
+								"error_palabra_ms": -0.6,
+								"error_cuadro_ms": -4.2
+							},
+							{
+								"subtitulo": "s86",
+								"palabra": "Tu",
+								"arranque_s": 58.224,
+								"arranque_ref_s": 63.124,
+								"flujo_ref_s": 63.138,
+								"desde_s": 58.2333,
+								"error_ms": 8.9,
+								"error_palabra_ms": 8.6,
+								"error_cuadro_ms": 9
+							},
+							{
+								"subtitulo": "s89",
+								"palabra": "Si",
+								"arranque_s": 60.882,
+								"arranque_ref_s": 65.782,
+								"flujo_ref_s": 65.8,
+								"desde_s": 60.9,
+								"error_ms": 17.7,
+								"error_palabra_ms": 11.7,
+								"error_cuadro_ms": 17.7
+							},
+							{
+								"subtitulo": "s91",
+								"palabra": "y",
+								"arranque_s": 62.232,
+								"arranque_ref_s": 67.299,
+								"flujo_ref_s": 67.314,
+								"desde_s": 62.2333,
+								"error_ms": 1.5,
+								"error_palabra_ms": 3.2,
+								"error_cuadro_ms": 1.5
+							}
+						],
+						"diagnostico": {
+							"fuente": "base",
+							"N": 12,
+							"p50_ms": 11.6,
+							"p95_ms": 18.1
+						},
+						"velocidad": 1
+					}
+				},
+				"ab": {
+					"titulo": "A/B contra el reel publicado",
+					"generado_en": "2026-12-26T02:13:37.303Z",
+					"checks": [
+						{
+							"id": "ab.par",
+							"nombre": "Reel publicado para comparar",
+							"nivel": "estetico",
+							"estado": "N/A",
+							"valor": null,
+							"criterio": "par aceptado en pruebas/pares.json o --publicado",
+							"n": null,
+							"fuente": "pruebas/pares.json",
+							"nota": "este proyecto no tiene reel publicado con qué comparar"
+						}
+					],
+					"detalle": [
+						"Sin A/B: el crudo de este proyecto no tiene par aceptado en pruebas/pares.json (pásale --publicado <mp4> si existe)."
+					]
+				}
+			}
+		},
+		"3": {
+			"secciones": {
+				"render": {
+					"titulo": "Render final",
+					"generado_en": "2026-12-26T02:30:59.462Z",
+					"checks": [
+						{
+							"id": "render.loudness",
+							"nombre": "Loudness integrada del MP4 final",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "-14.2 LUFS",
+							"criterio": "-14 ±1 LUFS",
+							"n": null,
+							"fuente": "ffmpeg ebur128=peak=true sobre salida/final-v3.mp4"
+						},
+						{
+							"id": "render.pico",
+							"nombre": "Pico real (true peak) del MP4 final",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "-1.4 dBTP",
+							"criterio": "≤ -1 dBTP",
+							"n": null,
+							"fuente": "ffmpeg ebur128=peak=true sobre salida/final-v3.mp4"
+						}
+					],
+					"tiempos_s": {
+						"validacion": 0.09,
+						"preparacion": 0.08,
+						"bundle": 0.95,
+						"navegador": 0.31,
+						"composicion": 0.24,
+						"video": 383.22,
+						"audio": 269.94,
+						"loudnorm": 3.57,
+						"mux": 0.84,
+						"medicion": 0.29,
+						"verificacion": 0.04
+					},
+					"detalle": [
+						"Salida: salida/final-v3.mp4 (165.0 MB, 2068 cuadros, 68.9333 s).",
+						"Loudness: 1ª pasada midió I -17.33 LUFS, pico -0.97 dBTP, LRA 2.3 LU; loudnorm aplicó en modo dynamic (objetivo I -14, TP -1.5, LRA 11). MP4 final: I -14.2 LUFS, LRA 2 LU, pico real -1.4 dBTP."
+					]
+				},
+				"qa": {
+					"titulo": "QA del MP4 final",
+					"generado_en": "2026-12-26T02:31:18.456Z",
+					"checks": [
+						{
+							"id": "qa.formato",
+							"nombre": "Formato del MP4",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "1440×2560 · 30/1 · h264 yuv420p · aac 48000 Hz",
+							"criterio": "1440×2560, 30/1, h264 yuv420p, AAC 48 kHz, sin rotación",
+							"n": null,
+							"fuente": "ffprobe de salida/final-v3.mp4"
+						},
+						{
+							"id": "qa.cuadros",
+							"nombre": "Cuadros = round(duracion_s × 30)",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": 2068,
+							"criterio": "= 2068",
+							"n": null,
+							"fuente": "ffprobe de salida/final-v3.mp4 (nb_frames)"
+						},
+						{
+							"id": "qa.audio_video",
+							"nombre": "Audio vs video",
+							"nivel": "bloqueante",
+							"estado": "PASA",
+							"valor": "0 cuadros (68.933 s vs 68.933 s)",
+							"criterio": "±1 cuadro",
+							"n": null,
+							"fuente": "ffprobe de salida/final-v3.mp4 (duración de cada pista)"
+						}
+					],
+					"tiempos_s": {
+						"verificacion": 0.04,
+						"stills": 10.71
+					},
+					"detalle": [
+						"Video: salida/final-v3.mp4 (1440×2560, 2068 cuadros).",
+						"Stills: 196 (inicio y mitad de cada subtítulo) en proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills; hojas de contacto: proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-01.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-02.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-03.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-04.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-05.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-06.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-07.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-08.jpg, proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-09.jpg."
+					],
+					"datos": {
+						"verificacion": {
+							"ancho": 1440,
+							"alto": 2560,
+							"r_frame_rate": "30/1",
+							"codec_video": "h264",
+							"pix_fmt": "yuv420p",
+							"cuadros": 2068,
+							"cuadros_esperados": 2068,
+							"duracion_video_s": 68.933333,
+							"duracion_audio_s": 68.933333,
+							"codec_audio": "aac",
+							"muestreo_audio": 48000,
+							"dif_cuadros_audio_video": 0
+						},
+						"stills": [
+							{
+								"cuadro": 5,
+								"etiqueta": "s1 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000005.jpg"
+							},
+							{
+								"cuadro": 13,
+								"etiqueta": "s1 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000013.jpg"
+							},
+							{
+								"cuadro": 22,
+								"etiqueta": "s2 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000022.jpg"
+							},
+							{
+								"cuadro": 35,
+								"etiqueta": "s2 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000035.jpg"
+							},
+							{
+								"cuadro": 49,
+								"etiqueta": "s3 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000049.jpg"
+							},
+							{
+								"cuadro": 57,
+								"etiqueta": "s3 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000057.jpg"
+							},
+							{
+								"cuadro": 65,
+								"etiqueta": "s4 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000065.jpg"
+							},
+							{
+								"cuadro": 74,
+								"etiqueta": "s4 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000074.jpg"
+							},
+							{
+								"cuadro": 82,
+								"etiqueta": "s5 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000082.jpg"
+							},
+							{
+								"cuadro": 90,
+								"etiqueta": "s5 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000090.jpg"
+							},
+							{
+								"cuadro": 100,
+								"etiqueta": "s6 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000100.jpg"
+							},
+							{
+								"cuadro": 107,
+								"etiqueta": "s6 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000107.jpg"
+							},
+							{
+								"cuadro": 114,
+								"etiqueta": "s7 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000114.jpg"
+							},
+							{
+								"cuadro": 126,
+								"etiqueta": "s7 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000126.jpg"
+							},
+							{
+								"cuadro": 137,
+								"etiqueta": "s8 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000137.jpg"
+							},
+							{
+								"cuadro": 151,
+								"etiqueta": "s8 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000151.jpg"
+							},
+							{
+								"cuadro": 164,
+								"etiqueta": "s9 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000164.jpg"
+							},
+							{
+								"cuadro": 179,
+								"etiqueta": "s9 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000179.jpg"
+							},
+							{
+								"cuadro": 193,
+								"etiqueta": "s10 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000193.jpg"
+							},
+							{
+								"cuadro": 200,
+								"etiqueta": "s10 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000200.jpg"
+							},
+							{
+								"cuadro": 207,
+								"etiqueta": "s11 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000207.jpg"
+							},
+							{
+								"cuadro": 216,
+								"etiqueta": "s11 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000216.jpg"
+							},
+							{
+								"cuadro": 228,
+								"etiqueta": "s12 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000228.jpg"
+							},
+							{
+								"cuadro": 237,
+								"etiqueta": "s12 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000237.jpg"
+							},
+							{
+								"cuadro": 247,
+								"etiqueta": "s13 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000247.jpg"
+							},
+							{
+								"cuadro": 257,
+								"etiqueta": "s13 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000257.jpg"
+							},
+							{
+								"cuadro": 266,
+								"etiqueta": "s14 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000266.jpg"
+							},
+							{
+								"cuadro": 275,
+								"etiqueta": "s14 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000275.jpg"
+							},
+							{
+								"cuadro": 284,
+								"etiqueta": "s15 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000284.jpg"
+							},
+							{
+								"cuadro": 290,
+								"etiqueta": "s15 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000290.jpg"
+							},
+							{
+								"cuadro": 296,
+								"etiqueta": "s16 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000296.jpg"
+							},
+							{
+								"cuadro": 310,
+								"etiqueta": "s16 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000310.jpg"
+							},
+							{
+								"cuadro": 323,
+								"etiqueta": "s17 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000323.jpg"
+							},
+							{
+								"cuadro": 341,
+								"etiqueta": "s17 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000341.jpg"
+							},
+							{
+								"cuadro": 359,
+								"etiqueta": "s18 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000359.jpg"
+							},
+							{
+								"cuadro": 369,
+								"etiqueta": "s18 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000369.jpg"
+							},
+							{
+								"cuadro": 384,
+								"etiqueta": "s19 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000384.jpg"
+							},
+							{
+								"cuadro": 393,
+								"etiqueta": "s19 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000393.jpg"
+							},
+							{
+								"cuadro": 401,
+								"etiqueta": "s20 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000401.jpg"
+							},
+							{
+								"cuadro": 411,
+								"etiqueta": "s20 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000411.jpg"
+							},
+							{
+								"cuadro": 420,
+								"etiqueta": "s21 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000420.jpg"
+							},
+							{
+								"cuadro": 426,
+								"etiqueta": "s21 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000426.jpg"
+							},
+							{
+								"cuadro": 432,
+								"etiqueta": "s22 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000432.jpg"
+							},
+							{
+								"cuadro": 443,
+								"etiqueta": "s22 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000443.jpg"
+							},
+							{
+								"cuadro": 457,
+								"etiqueta": "s23 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000457.jpg"
+							},
+							{
+								"cuadro": 468,
+								"etiqueta": "s23 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000468.jpg"
+							},
+							{
+								"cuadro": 480,
+								"etiqueta": "s24 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000480.jpg"
+							},
+							{
+								"cuadro": 488,
+								"etiqueta": "s24 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000488.jpg"
+							},
+							{
+								"cuadro": 499,
+								"etiqueta": "s25 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000499.jpg"
+							},
+							{
+								"cuadro": 506,
+								"etiqueta": "s25 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000506.jpg"
+							},
+							{
+								"cuadro": 514,
+								"etiqueta": "s26 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000514.jpg"
+							},
+							{
+								"cuadro": 521,
+								"etiqueta": "s26 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000521.jpg"
+							},
+							{
+								"cuadro": 529,
+								"etiqueta": "s27 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000529.jpg"
+							},
+							{
+								"cuadro": 535,
+								"etiqueta": "s27 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000535.jpg"
+							},
+							{
+								"cuadro": 541,
+								"etiqueta": "s28 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000541.jpg"
+							},
+							{
+								"cuadro": 555,
+								"etiqueta": "s28 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000555.jpg"
+							},
+							{
+								"cuadro": 572,
+								"etiqueta": "s29 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000572.jpg"
+							},
+							{
+								"cuadro": 580,
+								"etiqueta": "s29 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000580.jpg"
+							},
+							{
+								"cuadro": 587,
+								"etiqueta": "s30 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000587.jpg"
+							},
+							{
+								"cuadro": 596,
+								"etiqueta": "s30 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000596.jpg"
+							},
+							{
+								"cuadro": 607,
+								"etiqueta": "s31 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000607.jpg"
+							},
+							{
+								"cuadro": 620,
+								"etiqueta": "s31 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000620.jpg"
+							},
+							{
+								"cuadro": 634,
+								"etiqueta": "s32 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000634.jpg"
+							},
+							{
+								"cuadro": 645,
+								"etiqueta": "s32 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000645.jpg"
+							},
+							{
+								"cuadro": 657,
+								"etiqueta": "s33 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000657.jpg"
+							},
+							{
+								"cuadro": 662,
+								"etiqueta": "s33 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000662.jpg"
+							},
+							{
+								"cuadro": 667,
+								"etiqueta": "s34 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000667.jpg"
+							},
+							{
+								"cuadro": 676,
+								"etiqueta": "s34 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000676.jpg"
+							},
+							{
+								"cuadro": 685,
+								"etiqueta": "s35 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000685.jpg"
+							},
+							{
+								"cuadro": 696,
+								"etiqueta": "s35 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000696.jpg"
+							},
+							{
+								"cuadro": 707,
+								"etiqueta": "s36 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000707.jpg"
+							},
+							{
+								"cuadro": 715,
+								"etiqueta": "s36 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000715.jpg"
+							},
+							{
+								"cuadro": 722,
+								"etiqueta": "s37 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000722.jpg"
+							},
+							{
+								"cuadro": 727,
+								"etiqueta": "s37 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000727.jpg"
+							},
+							{
+								"cuadro": 735,
+								"etiqueta": "s38 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000735.jpg"
+							},
+							{
+								"cuadro": 741,
+								"etiqueta": "s38 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000741.jpg"
+							},
+							{
+								"cuadro": 748,
+								"etiqueta": "s39 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000748.jpg"
+							},
+							{
+								"cuadro": 758,
+								"etiqueta": "s39 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000758.jpg"
+							},
+							{
+								"cuadro": 768,
+								"etiqueta": "s40 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000768.jpg"
+							},
+							{
+								"cuadro": 783,
+								"etiqueta": "s40 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000783.jpg"
+							},
+							{
+								"cuadro": 797,
+								"etiqueta": "s41 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000797.jpg"
+							},
+							{
+								"cuadro": 808,
+								"etiqueta": "s41 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000808.jpg"
+							},
+							{
+								"cuadro": 818,
+								"etiqueta": "s42 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000818.jpg"
+							},
+							{
+								"cuadro": 821,
+								"etiqueta": "s42 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000821.jpg"
+							},
+							{
+								"cuadro": 824,
+								"etiqueta": "s43 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000824.jpg"
+							},
+							{
+								"cuadro": 835,
+								"etiqueta": "s43 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000835.jpg"
+							},
+							{
+								"cuadro": 848,
+								"etiqueta": "s44 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000848.jpg"
+							},
+							{
+								"cuadro": 854,
+								"etiqueta": "s44 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000854.jpg"
+							},
+							{
+								"cuadro": 865,
+								"etiqueta": "s45 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000865.jpg"
+							},
+							{
+								"cuadro": 882,
+								"etiqueta": "s45 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000882.jpg"
+							},
+							{
+								"cuadro": 899,
+								"etiqueta": "s46 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000899.jpg"
+							},
+							{
+								"cuadro": 910,
+								"etiqueta": "s46 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000910.jpg"
+							},
+							{
+								"cuadro": 920,
+								"etiqueta": "s47 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000920.jpg"
+							},
+							{
+								"cuadro": 930,
+								"etiqueta": "s47 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000930.jpg"
+							},
+							{
+								"cuadro": 944,
+								"etiqueta": "s48 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000944.jpg"
+							},
+							{
+								"cuadro": 956,
+								"etiqueta": "s48 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000956.jpg"
+							},
+							{
+								"cuadro": 967,
+								"etiqueta": "s49 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000967.jpg"
+							},
+							{
+								"cuadro": 975,
+								"etiqueta": "s49 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000975.jpg"
+							},
+							{
+								"cuadro": 983,
+								"etiqueta": "s50 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000983.jpg"
+							},
+							{
+								"cuadro": 990,
+								"etiqueta": "s50 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000990.jpg"
+							},
+							{
+								"cuadro": 996,
+								"etiqueta": "s51 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c000996.jpg"
+							},
+							{
+								"cuadro": 1008,
+								"etiqueta": "s51 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001008.jpg"
+							},
+							{
+								"cuadro": 1022,
+								"etiqueta": "s52 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001022.jpg"
+							},
+							{
+								"cuadro": 1037,
+								"etiqueta": "s52 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001037.jpg"
+							},
+							{
+								"cuadro": 1052,
+								"etiqueta": "s53 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001052.jpg"
+							},
+							{
+								"cuadro": 1066,
+								"etiqueta": "s53 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001066.jpg"
+							},
+							{
+								"cuadro": 1080,
+								"etiqueta": "s54 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001080.jpg"
+							},
+							{
+								"cuadro": 1092,
+								"etiqueta": "s54 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001092.jpg"
+							},
+							{
+								"cuadro": 1104,
+								"etiqueta": "s55 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001104.jpg"
+							},
+							{
+								"cuadro": 1113,
+								"etiqueta": "s55 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001113.jpg"
+							},
+							{
+								"cuadro": 1122,
+								"etiqueta": "s56 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001122.jpg"
+							},
+							{
+								"cuadro": 1131,
+								"etiqueta": "s56 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001131.jpg"
+							},
+							{
+								"cuadro": 1140,
+								"etiqueta": "s57 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001140.jpg"
+							},
+							{
+								"cuadro": 1152,
+								"etiqueta": "s57 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001152.jpg"
+							},
+							{
+								"cuadro": 1167,
+								"etiqueta": "s58 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001167.jpg"
+							},
+							{
+								"cuadro": 1178,
+								"etiqueta": "s58 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001178.jpg"
+							},
+							{
+								"cuadro": 1189,
+								"etiqueta": "s59 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001189.jpg"
+							},
+							{
+								"cuadro": 1202,
+								"etiqueta": "s59 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001202.jpg"
+							},
+							{
+								"cuadro": 1217,
+								"etiqueta": "s60 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001217.jpg"
+							},
+							{
+								"cuadro": 1225,
+								"etiqueta": "s60 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001225.jpg"
+							},
+							{
+								"cuadro": 1232,
+								"etiqueta": "s61 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001232.jpg"
+							},
+							{
+								"cuadro": 1248,
+								"etiqueta": "s61 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001248.jpg"
+							},
+							{
+								"cuadro": 1264,
+								"etiqueta": "s62 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001264.jpg"
+							},
+							{
+								"cuadro": 1273,
+								"etiqueta": "s62 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001273.jpg"
+							},
+							{
+								"cuadro": 1282,
+								"etiqueta": "s63 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001282.jpg"
+							},
+							{
+								"cuadro": 1295,
+								"etiqueta": "s63 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001295.jpg"
+							},
+							{
+								"cuadro": 1309,
+								"etiqueta": "s64 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001309.jpg"
+							},
+							{
+								"cuadro": 1323,
+								"etiqueta": "s64 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001323.jpg"
+							},
+							{
+								"cuadro": 1337,
+								"etiqueta": "s65 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001337.jpg"
+							},
+							{
+								"cuadro": 1345,
+								"etiqueta": "s65 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001345.jpg"
+							},
+							{
+								"cuadro": 1354,
+								"etiqueta": "s66 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001354.jpg"
+							},
+							{
+								"cuadro": 1359,
+								"etiqueta": "s66 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001359.jpg"
+							},
+							{
+								"cuadro": 1365,
+								"etiqueta": "s67 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001365.jpg"
+							},
+							{
+								"cuadro": 1376,
+								"etiqueta": "s67 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001376.jpg"
+							},
+							{
+								"cuadro": 1390,
+								"etiqueta": "s68 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001390.jpg"
+							},
+							{
+								"cuadro": 1398,
+								"etiqueta": "s68 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001398.jpg"
+							},
+							{
+								"cuadro": 1406,
+								"etiqueta": "s69 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001406.jpg"
+							},
+							{
+								"cuadro": 1416,
+								"etiqueta": "s69 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001416.jpg"
+							},
+							{
+								"cuadro": 1429,
+								"etiqueta": "s70 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001429.jpg"
+							},
+							{
+								"cuadro": 1442,
+								"etiqueta": "s70 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001442.jpg"
+							},
+							{
+								"cuadro": 1454,
+								"etiqueta": "s71 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001454.jpg"
+							},
+							{
+								"cuadro": 1464,
+								"etiqueta": "s71 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001464.jpg"
+							},
+							{
+								"cuadro": 1474,
+								"etiqueta": "s72 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001474.jpg"
+							},
+							{
+								"cuadro": 1484,
+								"etiqueta": "s72 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001484.jpg"
+							},
+							{
+								"cuadro": 1495,
+								"etiqueta": "s73 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001495.jpg"
+							},
+							{
+								"cuadro": 1500,
+								"etiqueta": "s73 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001500.jpg"
+							},
+							{
+								"cuadro": 1505,
+								"etiqueta": "s74 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001505.jpg"
+							},
+							{
+								"cuadro": 1516,
+								"etiqueta": "s74 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001516.jpg"
+							},
+							{
+								"cuadro": 1527,
+								"etiqueta": "s75 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001527.jpg"
+							},
+							{
+								"cuadro": 1537,
+								"etiqueta": "s75 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001537.jpg"
+							},
+							{
+								"cuadro": 1547,
+								"etiqueta": "s76 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001547.jpg"
+							},
+							{
+								"cuadro": 1557,
+								"etiqueta": "s76 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001557.jpg"
+							},
+							{
+								"cuadro": 1570,
+								"etiqueta": "s77 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001570.jpg"
+							},
+							{
+								"cuadro": 1577,
+								"etiqueta": "s77 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001577.jpg"
+							},
+							{
+								"cuadro": 1584,
+								"etiqueta": "s78 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001584.jpg"
+							},
+							{
+								"cuadro": 1598,
+								"etiqueta": "s78 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001598.jpg"
+							},
+							{
+								"cuadro": 1614,
+								"etiqueta": "s79 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001614.jpg"
+							},
+							{
+								"cuadro": 1623,
+								"etiqueta": "s79 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001623.jpg"
+							},
+							{
+								"cuadro": 1631,
+								"etiqueta": "s80 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001631.jpg"
+							},
+							{
+								"cuadro": 1637,
+								"etiqueta": "s80 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001637.jpg"
+							},
+							{
+								"cuadro": 1642,
+								"etiqueta": "s81 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001642.jpg"
+							},
+							{
+								"cuadro": 1652,
+								"etiqueta": "s81 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001652.jpg"
+							},
+							{
+								"cuadro": 1661,
+								"etiqueta": "s82 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001661.jpg"
+							},
+							{
+								"cuadro": 1667,
+								"etiqueta": "s82 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001667.jpg"
+							},
+							{
+								"cuadro": 1672,
+								"etiqueta": "s83 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001672.jpg"
+							},
+							{
+								"cuadro": 1683,
+								"etiqueta": "s83 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001683.jpg"
+							},
+							{
+								"cuadro": 1699,
+								"etiqueta": "s84 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001699.jpg"
+							},
+							{
+								"cuadro": 1710,
+								"etiqueta": "s84 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001710.jpg"
+							},
+							{
+								"cuadro": 1721,
+								"etiqueta": "s85 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001721.jpg"
+							},
+							{
+								"cuadro": 1734,
+								"etiqueta": "s85 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001734.jpg"
+							},
+							{
+								"cuadro": 1747,
+								"etiqueta": "s86 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001747.jpg"
+							},
+							{
+								"cuadro": 1760,
+								"etiqueta": "s86 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001760.jpg"
+							},
+							{
+								"cuadro": 1772,
+								"etiqueta": "s87 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001772.jpg"
+							},
+							{
+								"cuadro": 1783,
+								"etiqueta": "s87 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001783.jpg"
+							},
+							{
+								"cuadro": 1794,
+								"etiqueta": "s88 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001794.jpg"
+							},
+							{
+								"cuadro": 1810,
+								"etiqueta": "s88 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001810.jpg"
+							},
+							{
+								"cuadro": 1827,
+								"etiqueta": "s89 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001827.jpg"
+							},
+							{
+								"cuadro": 1835,
+								"etiqueta": "s89 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001835.jpg"
+							},
+							{
+								"cuadro": 1842,
+								"etiqueta": "s90 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001842.jpg"
+							},
+							{
+								"cuadro": 1853,
+								"etiqueta": "s90 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001853.jpg"
+							},
+							{
+								"cuadro": 1867,
+								"etiqueta": "s91 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001867.jpg"
+							},
+							{
+								"cuadro": 1878,
+								"etiqueta": "s91 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001878.jpg"
+							},
+							{
+								"cuadro": 1890,
+								"etiqueta": "s92 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001890.jpg"
+							},
+							{
+								"cuadro": 1896,
+								"etiqueta": "s92 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001896.jpg"
+							},
+							{
+								"cuadro": 1901,
+								"etiqueta": "s93 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001901.jpg"
+							},
+							{
+								"cuadro": 1910,
+								"etiqueta": "s93 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001910.jpg"
+							},
+							{
+								"cuadro": 1919,
+								"etiqueta": "s94 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001919.jpg"
+							},
+							{
+								"cuadro": 1925,
+								"etiqueta": "s94 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001925.jpg"
+							},
+							{
+								"cuadro": 1930,
+								"etiqueta": "s95 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001930.jpg"
+							},
+							{
+								"cuadro": 1937,
+								"etiqueta": "s95 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001937.jpg"
+							},
+							{
+								"cuadro": 1945,
+								"etiqueta": "s96 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001945.jpg"
+							},
+							{
+								"cuadro": 1953,
+								"etiqueta": "s96 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001953.jpg"
+							},
+							{
+								"cuadro": 1964,
+								"etiqueta": "s97 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001964.jpg"
+							},
+							{
+								"cuadro": 1971,
+								"etiqueta": "s97 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001971.jpg"
+							},
+							{
+								"cuadro": 1977,
+								"etiqueta": "s98 inicio",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001977.jpg"
+							},
+							{
+								"cuadro": 1990,
+								"etiqueta": "s98 mitad",
+								"ruta": "proyectos/2026-12-25-reel-room37-largo-c/qa/v3/stills/c001990.jpg"
+							}
+						],
+						"hojas": [
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-01.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-02.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-03.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-04.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-05.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-06.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-07.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-08.jpg",
+							"proyectos/2026-12-25-reel-room37-largo-c/qa/v3/hoja-09.jpg"
+						]
+					}
+				},
+				"sincronia": {
+					"titulo": "Sincronía de subtítulos",
+					"generado_en": "2026-12-26T02:31:19.306Z",
+					"checks": [
+						{
+							"id": "sincronia.consenso",
+							"nombre": "Sincronía de subtítulos (verdad de consenso)",
+							"nivel": "estetico",
+							"estado": "PASA",
+							"valor": "p50 9.6 ms · p95 18.2 ms",
+							"criterio": "p50 ≤ 25 ms y p95 ≤ 45 ms (N ≥ 10)",
+							"n": 25,
+							"fuente": "audio del crudo (audio16k.wav) pasado a la base con sus tramos; consenso: fin de pausa de silencedetect (n=-35dB, d=0.25 s) que coincide a ±25 ms con el arranque por flujo espectral (aspectralstats flux, Hann 256 muestras a 16 kHz, +20 dB sobre la mediana de la pausa)"
+						}
+					],
+					"detalle": [
+						"Fuente: audio del crudo (audio16k.wav) pasado a la base con sus tramos (proyectos/2026-12-25-reel-room37-largo-c/audio16k.wav, 72.2 s). Pausas ≥ 0.25 s: 32; arranques: 31; con consenso: 28; emparejados (N): 25.",
+						"Error = desde del subtítulo − arranque. p50 |error| 9.6 ms, p95 18.2 ms, mediana con signo 3.6 ms, dentro de -67…+45 ms: 100 %.",
+						"Excluidos: 3: silencedetect y el flujo no coinciden a ±25 ms · 3: el subtítulo más cercano no empieza con la primera palabra tras la pausa.",
+						"Peores: s70 \"tu\" 19.8 ms (arranque 47.614 s) · s36 \"pero\" 18.3 ms (arranque 23.548 s) · s23 \"pero\" 17.9 ms (arranque 15.215 s) · s89 \"Si\" 17.7 ms (arranque 60.882 s) · s65 \"y\" -15.1 ms (arranque 44.582 s).",
+						"Diagnóstico (no cuenta): con el audio de la base salen N = 12, p50 11.6 ms, p95 18.1 ms (15 pausas ≥ 0.25 s, 15 con consenso).",
+						"La re-transcripción solo alerta; la aprobación final de la sincronía es tu veredicto en el lado a lado."
+					],
+					"datos": {
+						"fuente": "original",
+						"N": 25,
+						"p50_ms": 9.6,
+						"p95_ms": 18.2,
+						"mediana_error_ms": 3.6,
+						"dentro_pct": 100,
+						"pausas": 32,
+						"arranques": 31,
+						"consenso": 28,
+						"excluidos": {
+							"sinConsenso": 3,
+							"enCorte": 0,
+							"sinPalabra": 0,
+							"palabraRepetida": 0,
+							"noEmpieza": 3
+						},
+						"pares": [
+							{
+								"subtitulo": "s3",
+								"palabra": "pero",
+								"arranque_s": 1.622,
+								"arranque_ref_s": 1.622,
+								"flujo_ref_s": 1.636,
+								"desde_s": 1.6333,
+								"error_ms": 11.6,
+								"error_palabra_ms": 8.3,
+								"error_cuadro_ms": 11.6
+							},
+							{
+								"subtitulo": "s6",
+								"palabra": "Ya",
+								"arranque_s": 3.343,
+								"arranque_ref_s": 3.743,
+								"flujo_ref_s": 3.748,
+								"desde_s": 3.3333,
+								"error_ms": -9.6,
+								"error_palabra_ms": 0.1,
+								"error_cuadro_ms": -9.6
+							},
+							{
+								"subtitulo": "s12",
+								"palabra": "Y",
+								"arranque_s": 7.611,
+								"arranque_ref_s": 8.244,
+								"flujo_ref_s": 8.25,
+								"desde_s": 7.6,
+								"error_ms": -10.7,
+								"error_palabra_ms": 2.3,
+								"error_cuadro_ms": -10.7
+							},
+							{
+								"subtitulo": "s19",
+								"palabra": "Rediseñaste",
+								"arranque_s": 12.788,
+								"arranque_ref_s": 13.522,
+								"flujo_ref_s": 13.538,
+								"desde_s": 12.8,
+								"error_ms": 11.6,
+								"error_palabra_ms": 2.6,
+								"error_cuadro_ms": 11.6
+							},
+							{
+								"subtitulo": "s23",
+								"palabra": "pero",
+								"arranque_s": 15.215,
+								"arranque_ref_s": 16.049,
+								"flujo_ref_s": 16.068,
+								"desde_s": 15.2333,
+								"error_ms": 17.9,
+								"error_palabra_ms": 16.6,
+								"error_cuadro_ms": 17.9
+							},
+							{
+								"subtitulo": "s29",
+								"palabra": "y",
+								"arranque_s": 19.071,
+								"arranque_ref_s": 20.137,
+								"flujo_ref_s": 20.15,
+								"desde_s": 19.0667,
+								"error_ms": -3.9,
+								"error_palabra_ms": 3.4,
+								"error_cuadro_ms": -4
+							},
+							{
+								"subtitulo": "s31",
+								"palabra": "Pero",
+								"arranque_s": 20.238,
+								"arranque_ref_s": 21.538,
+								"flujo_ref_s": 21.548,
+								"desde_s": 20.2333,
+								"error_ms": -5,
+								"error_palabra_ms": 0.8,
+								"error_cuadro_ms": -4.9
+							},
+							{
+								"subtitulo": "s33",
+								"palabra": "Ninguna",
+								"arranque_s": 21.914,
+								"arranque_ref_s": 23.681,
+								"flujo_ref_s": 23.688,
+								"desde_s": 21.9,
+								"error_ms": -14.2,
+								"error_palabra_ms": 1.8,
+								"error_cuadro_ms": -14.2
+							},
+							{
+								"subtitulo": "s36",
+								"palabra": "pero",
+								"arranque_s": 23.548,
+								"arranque_ref_s": 25.315,
+								"flujo_ref_s": 25.328,
+								"desde_s": 23.5667,
+								"error_ms": 18.3,
+								"error_palabra_ms": 6.6,
+								"error_cuadro_ms": 18.3
+							},
+							{
+								"subtitulo": "s38",
+								"palabra": "Piensa",
+								"arranque_s": 24.496,
+								"arranque_ref_s": 26.563,
+								"flujo_ref_s": 26.568,
+								"desde_s": 24.5,
+								"error_ms": 3.6,
+								"error_palabra_ms": 0.6,
+								"error_cuadro_ms": 3.6
+							},
+							{
+								"subtitulo": "s41",
+								"palabra": "No",
+								"arranque_s": 26.558,
+								"arranque_ref_s": 28.624,
+								"flujo_ref_s": 28.63,
+								"desde_s": 26.5667,
+								"error_ms": 9.1,
+								"error_palabra_ms": 0.4,
+								"error_cuadro_ms": 9.1
+							},
+							{
+								"subtitulo": "s44",
+								"palabra": "Primero",
+								"arranque_s": 28.255,
+								"arranque_ref_s": 30.488,
+								"flujo_ref_s": 30.506,
+								"desde_s": 28.2667,
+								"error_ms": 11.8,
+								"error_palabra_ms": 3.1,
+								"error_cuadro_ms": 11.7
+							},
+							{
+								"subtitulo": "s48",
+								"palabra": "En",
+								"arranque_s": 31.47,
+								"arranque_ref_s": 33.936,
+								"flujo_ref_s": 33.942,
+								"desde_s": 31.4667,
+								"error_ms": -3,
+								"error_palabra_ms": 1.3,
+								"error_cuadro_ms": -3
+							},
+							{
+								"subtitulo": "s58",
+								"palabra": "Y",
+								"arranque_s": 38.896,
+								"arranque_ref_s": 41.83,
+								"flujo_ref_s": 41.84,
+								"desde_s": 38.9,
+								"error_ms": 3.7,
+								"error_palabra_ms": 2.7,
+								"error_cuadro_ms": 3.7
+							},
+							{
+								"subtitulo": "s60",
+								"palabra": "Uno:",
+								"arranque_s": 40.552,
+								"arranque_ref_s": 43.918,
+								"flujo_ref_s": 43.922,
+								"desde_s": 40.5667,
+								"error_ms": 14.9,
+								"error_palabra_ms": 0.2,
+								"error_cuadro_ms": 14.9
+							},
+							{
+								"subtitulo": "s62",
+								"palabra": "Entendemos",
+								"arranque_s": 42.122,
+								"arranque_ref_s": 45.488,
+								"flujo_ref_s": 45.496,
+								"desde_s": 42.1333,
+								"error_ms": 11.7,
+								"error_palabra_ms": 0.4,
+								"error_cuadro_ms": 11.7
+							},
+							{
+								"subtitulo": "s65",
+								"palabra": "y",
+								"arranque_s": 44.582,
+								"arranque_ref_s": 47.948,
+								"flujo_ref_s": 47.956,
+								"desde_s": 44.5667,
+								"error_ms": -15.1,
+								"error_palabra_ms": 1.2,
+								"error_cuadro_ms": -15.1
+							},
+							{
+								"subtitulo": "s68",
+								"palabra": "Dos:",
+								"arranque_s": 46.337,
+								"arranque_ref_s": 50.171,
+								"flujo_ref_s": 50.192,
+								"desde_s": 46.3333,
+								"error_ms": -4.1,
+								"error_palabra_ms": 1.6,
+								"error_cuadro_ms": -4
+							},
+							{
+								"subtitulo": "s70",
+								"palabra": "tu",
+								"arranque_s": 47.614,
+								"arranque_ref_s": 51.68,
+								"flujo_ref_s": 51.702,
+								"desde_s": 47.6333,
+								"error_ms": 19.8,
+								"error_palabra_ms": 17.5,
+								"error_cuadro_ms": 19.8
+							},
+							{
+								"subtitulo": "s77",
+								"palabra": "Tres:",
+								"arranque_s": 52.332,
+								"arranque_ref_s": 56.799,
+								"flujo_ref_s": 56.816,
+								"desde_s": 52.3333,
+								"error_ms": 1.3,
+								"error_palabra_ms": 7,
+								"error_cuadro_ms": 1.3
+							},
+							{
+								"subtitulo": "s79",
+								"palabra": "Ponemos",
+								"arranque_s": 53.809,
+								"arranque_ref_s": 58.443,
+								"flujo_ref_s": 58.458,
+								"desde_s": 53.8,
+								"error_ms": -9.2,
+								"error_palabra_ms": 1.8,
+								"error_cuadro_ms": -9.2
+							},
+							{
+								"subtitulo": "s84",
+								"palabra": "Así",
+								"arranque_s": 56.638,
+								"arranque_ref_s": 61.538,
+								"flujo_ref_s": 61.542,
+								"desde_s": 56.6333,
+								"error_ms": -4.3,
+								"error_palabra_ms": -0.6,
+								"error_cuadro_ms": -4.2
+							},
+							{
+								"subtitulo": "s86",
+								"palabra": "Tu",
+								"arranque_s": 58.224,
+								"arranque_ref_s": 63.124,
+								"flujo_ref_s": 63.138,
+								"desde_s": 58.2333,
+								"error_ms": 8.9,
+								"error_palabra_ms": 8.6,
+								"error_cuadro_ms": 9
+							},
+							{
+								"subtitulo": "s89",
+								"palabra": "Si",
+								"arranque_s": 60.882,
+								"arranque_ref_s": 65.782,
+								"flujo_ref_s": 65.8,
+								"desde_s": 60.9,
+								"error_ms": 17.7,
+								"error_palabra_ms": 11.7,
+								"error_cuadro_ms": 17.7
+							},
+							{
+								"subtitulo": "s91",
+								"palabra": "y",
+								"arranque_s": 62.232,
+								"arranque_ref_s": 67.299,
+								"flujo_ref_s": 67.314,
+								"desde_s": 62.2333,
+								"error_ms": 1.5,
+								"error_palabra_ms": 3.2,
+								"error_cuadro_ms": 1.5
+							}
+						],
+						"diagnostico": {
+							"fuente": "base",
+							"N": 12,
+							"p50_ms": 11.6,
+							"p95_ms": 18.1
+						},
+						"velocidad": 1
+					}
+				},
+				"ab": {
+					"titulo": "A/B contra el reel publicado",
+					"generado_en": "2026-12-26T02:31:19.307Z",
+					"checks": [
+						{
+							"id": "ab.par",
+							"nombre": "Reel publicado para comparar",
+							"nivel": "estetico",
+							"estado": "N/A",
+							"valor": null,
+							"criterio": "par aceptado en pruebas/pares.json o --publicado",
+							"n": null,
+							"fuente": "pruebas/pares.json",
+							"nota": "este proyecto no tiene reel publicado con qué comparar"
+						}
+					],
+					"detalle": [
+						"Sin A/B: el crudo de este proyecto no tiene par aceptado en pruebas/pares.json (pásale --publicado <mp4> si existe)."
+					]
+				}
+			}
+		}
+	}
+}

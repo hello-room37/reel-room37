@@ -1,0 +1,144 @@
+{
+	"fuente": "audio16k.wav",
+	"duracion_s": 72.2,
+	"vad": {
+		"modelo": "ggml-silero-v5.1.2.bin",
+		"herramienta": "whisper-vad-speech-segments (whisper.cpp 1.9.5_2)"
+	},
+	"unir_menos_de_s": 0.3,
+	"margen_s": 0.2,
+	"voz": [
+		{
+			"inicio": 0.1,
+			"fin": 1.37
+		},
+		{
+			"inicio": 1.6,
+			"fin": 3.2
+		},
+		{
+			"inicio": 3.71,
+			"fin": 7.87
+		},
+		{
+			"inicio": 8.23,
+			"fin": 13.18
+		},
+		{
+			"inicio": 13.51,
+			"fin": 17.31
+		},
+		{
+			"inicio": 17.57,
+			"fin": 21.18
+		},
+		{
+			"inicio": 21.51,
+			"fin": 23.13
+		},
+		{
+			"inicio": 23.65,
+			"fin": 25.12
+		},
+		{
+			"inicio": 25.28,
+			"fin": 26.37
+		},
+		{
+			"inicio": 26.53,
+			"fin": 28.38
+		},
+		{
+			"inicio": 28.61,
+			"fin": 31.07
+		},
+		{
+			"inicio": 31.3,
+			"fin": 33.6
+		},
+		{
+			"inicio": 33.89,
+			"fin": 39.26
+		},
+		{
+			"inicio": 39.43,
+			"fin": 43.39
+		},
+		{
+			"inicio": 43.91,
+			"fin": 49.6
+		},
+		{
+			"inicio": 50.15,
+			"fin": 56.25
+		},
+		{
+			"inicio": 56.77,
+			"fin": 61.18
+		},
+		{
+			"inicio": 61.51,
+			"fin": 62.91
+		},
+		{
+			"inicio": 63.11,
+			"fin": 65.5
+		},
+		{
+			"inicio": 65.73,
+			"fin": 71.93
+		}
+	],
+	"tramos": [
+		{
+			"i": 0,
+			"inicio": 0,
+			"fin": 3.4
+		},
+		{
+			"i": 1,
+			"inicio": 3.51,
+			"fin": 8.05
+		},
+		{
+			"i": 2,
+			"inicio": 8.05,
+			"fin": 13.345
+		},
+		{
+			"i": 3,
+			"inicio": 13.345,
+			"fin": 21.345
+		},
+		{
+			"i": 4,
+			"inicio": 21.345,
+			"fin": 23.33
+		},
+		{
+			"i": 5,
+			"inicio": 23.45,
+			"fin": 43.59
+		},
+		{
+			"i": 6,
+			"inicio": 43.71,
+			"fin": 49.8
+		},
+		{
+			"i": 7,
+			"inicio": 49.95,
+			"fin": 56.45
+		},
+		{
+			"i": 8,
+			"inicio": 56.57,
+			"fin": 61.345
+		},
+		{
+			"i": 9,
+			"inicio": 61.345,
+			"fin": 72.13
+		}
+	]
+}

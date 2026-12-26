@@ -1,0 +1,148 @@
+{
+ "tomas": [
+  {
+   "crudo": "3832",
+   "desde": 6.633333333333334,
+   "hasta": 10.233333333333333,
+   "texto": "Tu marketing no está mal, pero falta que trabajes en equipo.",
+   "en": 0,
+   "lufs": -21.8,
+   "cara": 128,
+   "ganancia_db": 4.8,
+   "gamma": 0.94
+  },
+  {
+   "crudo": "3832",
+   "desde": 42.733333333333334,
+   "hasta": 47.233333333333334,
+   "texto": "Ya tienes página web, tienes campañas, tienes un CRM, pero todo sigue igual.",
+   "en": 3.6,
+   "lufs": -22.6,
+   "cara": 110,
+   "ganancia_db": 5.6,
+   "gamma": 1.023
+  },
+  {
+   "crudo": "3832",
+   "desde": 51.03333333333333,
+   "hasta": 54.166666666666664,
+   "texto": "Y quizá ya lo intentaste arreglar, cambiaste de agencia,",
+   "en": 8.1,
+   "lufs": -18.0,
+   "cara": 114,
+   "ganancia_db": 1.0,
+   "gamma": 0.974
+  },
+  {
+   "crudo": "3832",
+   "desde": 84.56666666666666,
+   "hasta": 86.7,
+   "texto": "pero las ventas siguen igual",
+   "en": 11.233,
+   "lufs": -21.2,
+   "cara": 113,
+   "ganancia_db": 4.2,
+   "gamma": 0.993
+  },
+  {
+   "crudo": "3832",
+   "desde": 89.36666666666666,
+   "hasta": 99.53333333333333,
+   "texto": "rediseñaste tu página y sí se ve mejor, pero el problema sigue ahí. Quizás hasta le metiste más dinero a las campañas y llegaron más leads. Pero las ventas no aumentaron.",
+   "en": 13.367,
+   "lufs": -20.8,
+   "cara": 110,
+   "ganancia_db": 3.8,
+   "gamma": 1.021
+  },
+  {
+   "crudo": "3832",
+   "desde": 114.86666666666666,
+   "hasta": 117.76666666666667,
+   "texto": "Ninguna de las piezas está mal, pero están solas.",
+   "en": 23.533,
+   "lufs": -21.0,
+   "cara": 108,
+   "ganancia_db": 4.0,
+   "gamma": 1.047
+  },
+  {
+   "crudo": "3832",
+   "desde": 176.7,
+   "hasta": 184.06666666666666,
+   "texto": "Piensa como si fueras a construir una casa. No compras primero las ventanas. Primero haces un plano. Lo mismo pasa con tu marketing.",
+   "en": 26.433,
+   "lufs": -21.1,
+   "cara": 107,
+   "ganancia_db": 4.1,
+   "gamma": 1.054
+  },
+  {
+   "crudo": "3832",
+   "desde": 355.3666666666667,
+   "hasta": 365.3333333333333,
+   "texto": "En Room 37 lo llamamos arquitectura de crecimiento. La estructura consiste en atraer, convertir y conservar a tus clientes. Y esto consta de tres pasos.",
+   "en": 33.8,
+   "lufs": -22.7,
+   "cara": 94,
+   "ganancia_db": 5.7,
+   "gamma": 1.14
+  },
+  {
+   "crudo": "3832",
+   "desde": 435.6333333333333,
+   "hasta": 441.9,
+   "texto": "1. Descubrimiento. Entendemos tu negocio, tu mercado y qué está frenando tu crecimiento.",
+   "en": 43.767,
+   "lufs": -21.5,
+   "cara": 107,
+   "ganancia_db": 4.5,
+   "gamma": 1.05
+  },
+  {
+   "crudo": "3832",
+   "desde": 507.1,
+   "hasta": 513.7333333333333,
+   "texto": "Dos, diseñamos tu mensaje, tu marca y el camino que lleva la persona hasta convertirse en tu cliente.",
+   "en": 50.033,
+   "lufs": -19.9,
+   "cara": 104,
+   "ganancia_db": 2.9,
+   "gamma": 1.091
+  },
+  {
+   "crudo": "3833",
+   "desde": 14.833333333333334,
+   "hasta": 19.566666666666666,
+   "texto": "3. Implementamos. Ponemos todo el sistema en marcha, medimos y ajustamos.",
+   "en": 56.667,
+   "lufs": -18.8,
+   "cara": 102,
+   "ganancia_db": 1.8,
+   "gamma": 1.116
+  },
+  {
+   "crudo": "3835",
+   "desde": 11.633333333333333,
+   "hasta": 15.866666666666667,
+   "texto": "Así todo trabaja junto, tu página web, tus campañas y tu CRM.",
+   "en": 61.4,
+   "lufs": -21.2,
+   "cara": 98,
+   "ganancia_db": 4.2,
+   "gamma": 1.14
+  },
+  {
+   "crudo": "3835",
+   "desde": 120.56666666666666,
+   "hasta": 127.13333333333334,
+   "texto": "Si ya inviertes en marketing y los resultados no son lo que esperas, agenda una sesión conmigo. Link en mi biografía.",
+   "en": 65.633,
+   "lufs": -19.2,
+   "cara": 107,
+   "ganancia_db": 2.2,
+   "gamma": 1.059
+  }
+ ],
+ "duracion_s": 72.2
+}

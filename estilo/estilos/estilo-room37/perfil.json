@@ -1,0 +1,191 @@
+{
+	"id": "estilo-room37",
+	"version": 1,
+	"estado": "aprobado",
+	"cuenta": "room37.mx",
+	"fecha": "2026-12-15",
+	"documento": "estilo/estilos/estilo-room37/perfil.md",
+	"base": "ninguna",
+	"referencia": {
+		"proyecto": "2026-12-25-reel-room37-largo-c",
+		"edicion": "edicion-v3.json",
+		"final": "proyectos/2026-12-25-reel-room37-largo-c/salida/final-v3.mp4",
+		"veredicto": "Aprobado (2026-12-25)"
+	},
+	"velocidad": {
+		"factor": 1.0
+	},
+	"cortes": {
+		"solo_silencios": null,
+		"sin_aires": null,
+		"quitar_repeticiones_y_autocorrecciones": null
+	},
+	"titular": {
+		"por_defecto": null,
+		"referencia": "sin titular fijo: el texto grande va detrás de la persona (texto_vivo)"
+	},
+	"subtitulos": {
+		"min_palabras": 1,
+		"max_palabras": 3,
+		"y": 1363
+	},
+	"tarjetas": {
+		"palabras_min": null,
+		"palabras_max": null,
+		"por_minuto": {
+			"valor": "N/A",
+			"n": 0,
+			"fuente": "overlays.ts solo reconoce tarjetas blancas y la referencia usa verdes: cuenta de menos"
+		},
+		"con_emoji": null,
+		"prompt_tecleado": null,
+		"literales": null
+	},
+	"stickers": {
+		"por_minuto": {
+			"valor": 0,
+			"n": 0,
+			"fuente": "decisión de marca: sin emoji ni stickers (room37 Design System)"
+		},
+		"sin_repetir_assets": true
+	},
+	"memes": {
+		"por_minuto": {
+			"valor": "N/A",
+			"n": 0,
+			"fuente": null
+		}
+	},
+	"sfx": {
+		"solo_fuentes": [],
+		"archivo": "biblioteca/sfx/preferencias.json"
+	},
+	"zona_segura": {
+		"x": [
+			135,
+			945
+		],
+		"y": [
+			220,
+			1600
+		],
+		"puede_tapar_cara": false
+	},
+	"demos": {
+		"tema": "oscuro"
+	},
+	"no_va": [
+		"fondo liso que borra el cuarto",
+		"verde y dorado de la referencia",
+		"emoji",
+		"signos de exclamación",
+		"rebotes y rotaciones",
+		"caja de color detrás del texto",
+		"más de una palabra naranja por vista",
+		"logos, clips o música de la referencia",
+		"cuarto oscurecido detrás de la persona",
+		"brincos a otra toma con otra ropa o distancia",
+		"la misma frase repetida en el reel"
+	],
+	"referencias": [
+		"DeUUFJQu8cw",
+		"DgGTuJ8v-53",
+		"Df2rLqYvFuz",
+		"DfdmCmANv7M",
+		"DfVQbnVPwg9",
+		"DfbHxfMNsOr"
+	],
+	"exportar_4k": {
+		"si_crudo_4k": false
+	},
+	"direccion": {
+		"sin_borrador_automatico": true,
+		"nota": "el texto grande y los gráficos los decide Claude por palabra; el borrador automático pone tarjetas blancas"
+	},
+	"motor": {
+		"version": 1,
+		"velocidad": {
+			"factor": 1.0,
+			"decision": "Supuesto del 2026-12-15: no se midió la velocidad de la voz en la referencia. Falta confirmarlo."
+		},
+		"aires": {
+			"hueco_minimo_s": 0.3,
+			"umbral_sobre_piso_db": 12,
+			"quitar_sueltos_s": 0,
+			"decision": "Supuesto del 2026-12-15: valores por defecto. No se midieron los aires de la referencia."
+		},
+		"zona": {
+			"subtitulos_y": 1363,
+			"puede_tapar_cara": false
+		},
+		"ritmo": {
+			"tarjetas_por_min": 0,
+			"stickers_por_min": 0,
+			"fuente": "gráficos puestos a mano por palabra; sin tarjetas automáticas ni stickers"
+		},
+		"decisiones": [
+			{
+				"fecha": "2026-12-15",
+				"tema": "fondo",
+				"cita": "me gustó cómo el fondo está oscuro, pero no se borra totalmente",
+				"nota": "persona con su luz, cuarto oscurecido; referencia: fondo 22 de 255 de luma, persona 99 (DfbHxfMNsOr, n=75 cuadros)"
+			},
+			{
+				"fecha": "2026-12-15",
+				"tema": "marca",
+				"cita": "Usa el sistema de diseño de room37",
+				"nota": "colores, tipografías y voz del room37 Design System"
+			},
+			{
+				"fecha": "2026-12-15",
+				"tema": "fondo",
+				"cita": "El fondo oscuro usalo cuando lo creas conveniente no siempre",
+				"nota": "oscurecer por tramos que decide Claude, no todo el video"
+			},
+			{
+				"fecha": "2026-12-15",
+				"tema": "fondo",
+				"cita": "Quuita los fondos oscuros, se ve muy mal el recorte",
+				"nota": "manda sobre las dos decisiones anteriores de fondo: el cuarto va con su luz natural"
+			},
+			{
+				"fecha": "2026-12-15",
+				"tema": "tomas",
+				"cita": "El brinco del segundo 16 se ve muy mal, quitalo · Tampoco me gusta el brinco del segundo 27",
+				"nota": "una sola toma por reel"
+			},
+			{
+				"fecha": "2026-12-15",
+				"tema": "cierre",
+				"cita": "Me gusto mucho el cierre",
+				"nota": "negro #171717, logotipo blanco y botón naranja AGENDA UNA SESIÓN, 2.8 s"
+			},
+			{
+				"fecha": "2026-12-25",
+				"tema": "color",
+				"cita": "Haz ajuste de color para que todo el video se vea con el mismo tono",
+				"nota": "igualar piel y playera de cada toma"
+			},
+			{
+				"fecha": "2026-12-25",
+				"tema": "logo",
+				"cita": "pon el logo al centro y arriba de mi"
+			},
+			{
+				"fecha": "2026-12-25",
+				"tema": "final",
+				"cita": "Manda a negros antes en el final para que no se vea cuadno cierro los ojos",
+				"nota": "cierre.adelanto_s: el negro cubre antes del parpadeo"
+			}
+		]
+	},
+	"marca": {
+		"negro": "#171717",
+		"blanco": "#F7F7F5",
+		"gris": "#B3B5B6",
+		"naranja": "#F79330",
+		"titulares": "Ingra (Adobe Fonts, activada en esta Mac)",
+		"texto": "Raleway",
+		"cartel": "Anton"
+	}
+}

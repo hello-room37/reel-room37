@@ -1,0 +1,2616 @@
+{
+	"version": 1,
+	"estilo_version": "1",
+	"estilo_hash": "estilo-room37",
+	"lienzo": {
+		"w": 1440,
+		"h": 2560,
+		"fps": 30,
+		"base": [
+			1080,
+			1920
+		]
+	},
+	"base": "p/2026-12-25-reel-room37-largo-c/base.mp4",
+	"duracion_s": 68.9333,
+	"titular": null,
+	"subtitulos": [
+		{
+			"id": "s1",
+			"desde": 0.1667,
+			"hasta": 0.7333,
+			"palabras": [
+				{
+					"i": 0,
+					"t": "Tu",
+					"d": 0.151,
+					"h": 0.171
+				},
+				{
+					"i": 1,
+					"t": "marketing",
+					"d": 0.521,
+					"h": 0.741
+				}
+			]
+		},
+		{
+			"id": "s2",
+			"desde": 0.7333,
+			"hasta": 1.6333,
+			"palabras": [
+				{
+					"i": 2,
+					"t": "no",
+					"d": 0.741,
+					"h": 0.861
+				},
+				{
+					"i": 3,
+					"t": "está",
+					"d": 0.881,
+					"h": 1.121
+				},
+				{
+					"i": 4,
+					"t": "mal,",
+					"d": 1.121,
+					"h": 1.371
+				}
+			]
+		},
+		{
+			"id": "s3",
+			"desde": 1.6333,
+			"hasta": 2.1667,
+			"palabras": [
+				{
+					"i": 5,
+					"t": "pero",
+					"d": 1.63,
+					"h": 1.711
+				},
+				{
+					"i": 6,
+					"t": "falta",
+					"d": 1.981,
+					"h": 2.181
+				}
+			]
+		},
+		{
+			"id": "s4",
+			"desde": 2.1667,
+			"hasta": 2.7333,
+			"palabras": [
+				{
+					"i": 7,
+					"t": "que",
+					"d": 2.181,
+					"h": 2.371
+				},
+				{
+					"i": 8,
+					"t": "trabaje",
+					"d": 2.441,
+					"h": 2.741
+				}
+			]
+		},
+		{
+			"id": "s5",
+			"desde": 2.7333,
+			"hasta": 3.3,
+			"palabras": [
+				{
+					"i": 9,
+					"t": "en",
+					"d": 2.741,
+					"h": 2.941
+				},
+				{
+					"i": 10,
+					"t": "equipo.",
+					"d": 2.941,
+					"h": 3.3
+				}
+			]
+		},
+		{
+			"id": "s6",
+			"desde": 3.3333,
+			"hasta": 3.8,
+			"palabras": [
+				{
+					"i": 11,
+					"t": "Ya",
+					"d": 3.343,
+					"h": 3.381
+				},
+				{
+					"i": 12,
+					"t": "tienes",
+					"d": 3.591,
+					"h": 3.791
+				}
+			]
+		},
+		{
+			"id": "s7",
+			"desde": 3.8,
+			"hasta": 4.5667,
+			"palabras": [
+				{
+					"i": 13,
+					"t": "página",
+					"d": 3.791,
+					"h": 4.171
+				},
+				{
+					"i": 14,
+					"t": "web,",
+					"d": 4.171,
+					"h": 4.491
+				}
+			]
+		},
+		{
+			"id": "s8",
+			"desde": 4.5667,
+			"hasta": 5.4667,
+			"palabras": [
+				{
+					"i": 15,
+					"t": "tienes",
+					"d": 4.551,
+					"h": 4.771
+				},
+				{
+					"i": 16,
+					"t": "campañas,",
+					"d": 4.771,
+					"h": 5.45
+				}
+			]
+		},
+		{
+			"id": "s9",
+			"desde": 5.4667,
+			"hasta": 6.4333,
+			"palabras": [
+				{
+					"i": 17,
+					"t": "tienes",
+					"d": 5.451,
+					"h": 5.671
+				},
+				{
+					"i": 18,
+					"t": "un",
+					"d": 5.671,
+					"h": 5.831
+				},
+				{
+					"i": 19,
+					"t": "CRM,",
+					"d": 5.831,
+					"h": 6.34
+				}
+			]
+		},
+		{
+			"id": "s10",
+			"desde": 6.4333,
+			"hasta": 6.9,
+			"palabras": [
+				{
+					"i": 20,
+					"t": "pero",
+					"d": 6.431,
+					"h": 6.651
+				},
+				{
+					"i": 21,
+					"t": "todo",
+					"d": 6.651,
+					"h": 6.911
+				}
+			]
+		},
+		{
+			"id": "s11",
+			"desde": 6.9,
+			"hasta": 7.5333,
+			"palabras": [
+				{
+					"i": 22,
+					"t": "sigue",
+					"d": 6.911,
+					"h": 7.191
+				},
+				{
+					"i": 23,
+					"t": "igual.",
+					"d": 7.191,
+					"h": 7.533
+				}
+			]
+		},
+		{
+			"id": "s12",
+			"desde": 7.6,
+			"hasta": 8.2333,
+			"palabras": [
+				{
+					"i": 24,
+					"t": "Y",
+					"d": 7.613,
+					"h": 7.633
+				},
+				{
+					"i": 25,
+					"t": "quizá",
+					"d": 7.798,
+					"h": 7.948
+				}
+			]
+		},
+		{
+			"id": "s13",
+			"desde": 8.2333,
+			"hasta": 8.8667,
+			"palabras": [
+				{
+					"i": 26,
+					"t": "ya",
+					"d": 8.218,
+					"h": 8.308
+				},
+				{
+					"i": 27,
+					"t": "lo",
+					"d": 8.338,
+					"h": 8.428
+				},
+				{
+					"i": 28,
+					"t": "intentaste",
+					"d": 8.458,
+					"h": 8.878
+				}
+			]
+		},
+		{
+			"id": "s14",
+			"desde": 8.8667,
+			"hasta": 9.4667,
+			"palabras": [
+				{
+					"i": 29,
+					"t": "arreglar,",
+					"d": 8.878,
+					"h": 9.438
+				}
+			]
+		},
+		{
+			"id": "s15",
+			"desde": 9.4667,
+			"hasta": 9.8667,
+			"palabras": [
+				{
+					"i": 30,
+					"t": "cambiaste",
+					"d": 9.477,
+					"h": 9.837
+				}
+			]
+		},
+		{
+			"id": "s16",
+			"desde": 9.8667,
+			"hasta": 10.7667,
+			"palabras": [
+				{
+					"i": 31,
+					"t": "de",
+					"d": 9.858,
+					"h": 9.988
+				},
+				{
+					"i": 32,
+					"t": "agencia,",
+					"d": 9.998,
+					"h": 10.548
+				}
+			]
+		},
+		{
+			"id": "s17",
+			"desde": 10.7667,
+			"hasta": 11.9667,
+			"palabras": [
+				{
+					"i": 33,
+					"t": "pero",
+					"d": 10.759,
+					"h": 11.018
+				},
+				{
+					"i": 34,
+					"t": "las",
+					"d": 11.425,
+					"h": 11.558
+				},
+				{
+					"i": 35,
+					"t": "ventas",
+					"d": 11.658,
+					"h": 11.958
+				}
+			]
+		},
+		{
+			"id": "s18",
+			"desde": 11.9667,
+			"hasta": 12.6333,
+			"palabras": [
+				{
+					"i": 36,
+					"t": "siguen",
+					"d": 11.958,
+					"h": 12.298
+				},
+				{
+					"i": 37,
+					"t": "igual.",
+					"d": 12.298,
+					"h": 12.633
+				}
+			]
+		},
+		{
+			"id": "s19",
+			"desde": 12.8,
+			"hasta": 13.3667,
+			"palabras": [
+				{
+					"i": 38,
+					"t": "Rediseñaste",
+					"d": 12.791,
+					"h": 13.353
+				}
+			]
+		},
+		{
+			"id": "s20",
+			"desde": 13.3667,
+			"hasta": 14.0,
+			"palabras": [
+				{
+					"i": 39,
+					"t": "tu",
+					"d": 13.353,
+					"h": 13.552
+				},
+				{
+					"i": 40,
+					"t": "página",
+					"d": 13.693,
+					"h": 14.013
+				}
+			]
+		},
+		{
+			"id": "s21",
+			"desde": 14.0,
+			"hasta": 14.4,
+			"palabras": [
+				{
+					"i": 41,
+					"t": "y",
+					"d": 14.013,
+					"h": 14.102
+				},
+				{
+					"i": 42,
+					"t": "sí",
+					"d": 14.173,
+					"h": 14.293
+				},
+				{
+					"i": 43,
+					"t": "se",
+					"d": 14.293,
+					"h": 14.413
+				}
+			]
+		},
+		{
+			"id": "s22",
+			"desde": 14.4,
+			"hasta": 15.1333,
+			"palabras": [
+				{
+					"i": 44,
+					"t": "ve",
+					"d": 14.413,
+					"h": 14.622
+				},
+				{
+					"i": 45,
+					"t": "mejor,",
+					"d": 14.693,
+					"h": 15.133
+				}
+			]
+		},
+		{
+			"id": "s23",
+			"desde": 15.2333,
+			"hasta": 16.0,
+			"palabras": [
+				{
+					"i": 46,
+					"t": "pero",
+					"d": 15.232,
+					"h": 15.393
+				},
+				{
+					"i": 47,
+					"t": "el",
+					"d": 15.393,
+					"h": 15.473
+				},
+				{
+					"i": 48,
+					"t": "problema",
+					"d": 15.773,
+					"h": 15.993
+				}
+			]
+		},
+		{
+			"id": "s24",
+			"desde": 16.0,
+			"hasta": 16.5333,
+			"palabras": [
+				{
+					"i": 49,
+					"t": "sigue",
+					"d": 15.993,
+					"h": 16.253
+				},
+				{
+					"i": 50,
+					"t": "ahí.",
+					"d": 16.253,
+					"h": 16.512
+				}
+			]
+		},
+		{
+			"id": "s25",
+			"desde": 16.6333,
+			"hasta": 17.1333,
+			"palabras": [
+				{
+					"i": 51,
+					"t": "Quizá",
+					"d": 16.632,
+					"h": 16.839
+				},
+				{
+					"i": 52,
+					"t": "hasta",
+					"d": 16.939,
+					"h": 17.119
+				}
+			]
+		},
+		{
+			"id": "s26",
+			"desde": 17.1333,
+			"hasta": 17.6333,
+			"palabras": [
+				{
+					"i": 53,
+					"t": "le",
+					"d": 17.119,
+					"h": 17.259
+				},
+				{
+					"i": 54,
+					"t": "metiste",
+					"d": 17.259,
+					"h": 17.639
+				}
+			]
+		},
+		{
+			"id": "s27",
+			"desde": 17.6333,
+			"hasta": 18.0333,
+			"palabras": [
+				{
+					"i": 55,
+					"t": "más",
+					"d": 17.639,
+					"h": 17.899
+				},
+				{
+					"i": 56,
+					"t": "dinero",
+					"d": 17.899,
+					"h": 18.019
+				}
+			]
+		},
+		{
+			"id": "s28",
+			"desde": 18.0333,
+			"hasta": 18.9667,
+			"palabras": [
+				{
+					"i": 57,
+					"t": "a",
+					"d": 18.019,
+					"h": 18.119
+				},
+				{
+					"i": 58,
+					"t": "las",
+					"d": 18.119,
+					"h": 18.299
+				},
+				{
+					"i": 59,
+					"t": "campañas",
+					"d": 18.299,
+					"h": 18.967
+				}
+			]
+		},
+		{
+			"id": "s29",
+			"desde": 19.0667,
+			"hasta": 19.5667,
+			"palabras": [
+				{
+					"i": 60,
+					"t": "y",
+					"d": 19.074,
+					"h": 19.148
+				},
+				{
+					"i": 61,
+					"t": "llegaron",
+					"d": 19.199,
+					"h": 19.579
+				}
+			]
+		},
+		{
+			"id": "s30",
+			"desde": 19.5667,
+			"hasta": 20.1333,
+			"palabras": [
+				{
+					"i": 62,
+					"t": "más",
+					"d": 19.579,
+					"h": 19.799
+				},
+				{
+					"i": 63,
+					"t": "leads.",
+					"d": 19.799,
+					"h": 20.133
+				}
+			]
+		},
+		{
+			"id": "s31",
+			"desde": 20.2333,
+			"hasta": 21.1333,
+			"palabras": [
+				{
+					"i": 64,
+					"t": "Pero",
+					"d": 20.239,
+					"h": 20.366
+				},
+				{
+					"i": 65,
+					"t": "las",
+					"d": 20.646,
+					"h": 20.816
+				},
+				{
+					"i": 66,
+					"t": "ventas",
+					"d": 20.866,
+					"h": 21.146
+				}
+			]
+		},
+		{
+			"id": "s32",
+			"desde": 21.1333,
+			"hasta": 21.8667,
+			"palabras": [
+				{
+					"i": 67,
+					"t": "no",
+					"d": 21.146,
+					"h": 21.246
+				},
+				{
+					"i": 68,
+					"t": "aumentaron.",
+					"d": 21.306,
+					"h": 21.867
+				}
+			]
+		},
+		{
+			"id": "s33",
+			"desde": 21.9,
+			"hasta": 22.2333,
+			"palabras": [
+				{
+					"i": 69,
+					"t": "Ninguna",
+					"d": 21.916,
+					"h": 22.134
+				}
+			]
+		},
+		{
+			"id": "s34",
+			"desde": 22.2333,
+			"hasta": 22.8333,
+			"palabras": [
+				{
+					"i": 70,
+					"t": "de",
+					"d": 22.244,
+					"h": 22.364
+				},
+				{
+					"i": 71,
+					"t": "las",
+					"d": 22.384,
+					"h": 22.564
+				},
+				{
+					"i": 72,
+					"t": "piezas",
+					"d": 22.564,
+					"h": 22.844
+				}
+			]
+		},
+		{
+			"id": "s35",
+			"desde": 22.8333,
+			"hasta": 23.5667,
+			"palabras": [
+				{
+					"i": 73,
+					"t": "está",
+					"d": 22.844,
+					"h": 23.084
+				},
+				{
+					"i": 74,
+					"t": "mal,",
+					"d": 23.124,
+					"h": 23.394
+				}
+			]
+		},
+		{
+			"id": "s36",
+			"desde": 23.5667,
+			"hasta": 24.0667,
+			"palabras": [
+				{
+					"i": 75,
+					"t": "pero",
+					"d": 23.555,
+					"h": 23.694
+				},
+				{
+					"i": 76,
+					"t": "están",
+					"d": 23.824,
+					"h": 24.064
+				}
+			]
+		},
+		{
+			"id": "s37",
+			"desde": 24.0667,
+			"hasta": 24.3667,
+			"palabras": [
+				{
+					"i": 77,
+					"t": "solas.",
+					"d": 24.064,
+					"h": 24.367
+				}
+			]
+		},
+		{
+			"id": "s38",
+			"desde": 24.5,
+			"hasta": 24.9333,
+			"palabras": [
+				{
+					"i": 78,
+					"t": "Piensa",
+					"d": 24.497,
+					"h": 24.517
+				},
+				{
+					"i": 79,
+					"t": "como",
+					"d": 24.804,
+					"h": 24.824
+				}
+			]
+		},
+		{
+			"id": "s39",
+			"desde": 24.9333,
+			"hasta": 25.6,
+			"palabras": [
+				{
+					"i": 80,
+					"t": "si",
+					"d": 24.924,
+					"h": 24.954
+				},
+				{
+					"i": 81,
+					"t": "fueras",
+					"d": 25.064,
+					"h": 25.224
+				},
+				{
+					"i": 82,
+					"t": "a",
+					"d": 25.224,
+					"h": 25.274
+				}
+			]
+		},
+		{
+			"id": "s40",
+			"desde": 25.6,
+			"hasta": 26.5667,
+			"palabras": [
+				{
+					"i": 83,
+					"t": "construir",
+					"d": 25.584,
+					"h": 25.764
+				},
+				{
+					"i": 84,
+					"t": "una",
+					"d": 25.764,
+					"h": 25.924
+				},
+				{
+					"i": 85,
+					"t": "casa.",
+					"d": 26.064,
+					"h": 26.344
+				}
+			]
+		},
+		{
+			"id": "s41",
+			"desde": 26.5667,
+			"hasta": 27.2667,
+			"palabras": [
+				{
+					"i": 86,
+					"t": "No",
+					"d": 26.558,
+					"h": 26.624
+				},
+				{
+					"i": 87,
+					"t": "compras",
+					"d": 26.844,
+					"h": 26.944
+				}
+			]
+		},
+		{
+			"id": "s42",
+			"desde": 27.2667,
+			"hasta": 27.4667,
+			"palabras": [
+				{
+					"i": 88,
+					"t": "primero",
+					"d": 27.264,
+					"h": 27.464
+				}
+			]
+		},
+		{
+			"id": "s43",
+			"desde": 27.4667,
+			"hasta": 28.1667,
+			"palabras": [
+				{
+					"i": 89,
+					"t": "las",
+					"d": 27.464,
+					"h": 27.644
+				},
+				{
+					"i": 90,
+					"t": "ventanas.",
+					"d": 27.644,
+					"h": 28.167
+				}
+			]
+		},
+		{
+			"id": "s44",
+			"desde": 28.2667,
+			"hasta": 28.6667,
+			"palabras": [
+				{
+					"i": 91,
+					"t": "Primero",
+					"d": 28.258,
+					"h": 28.318
+				}
+			]
+		},
+		{
+			"id": "s45",
+			"desde": 28.8333,
+			"hasta": 29.9667,
+			"palabras": [
+				{
+					"i": 92,
+					"t": "haces",
+					"d": 28.838,
+					"h": 29.081
+				},
+				{
+					"i": 93,
+					"t": "un",
+					"d": 29.091,
+					"h": 29.498
+				},
+				{
+					"i": 94,
+					"t": "plano.",
+					"d": 29.558,
+					"h": 29.946
+				}
+			]
+		},
+		{
+			"id": "s46",
+			"desde": 29.9667,
+			"hasta": 30.6667,
+			"palabras": [
+				{
+					"i": 95,
+					"t": "Lo",
+					"d": 29.956,
+					"h": 29.978
+				},
+				{
+					"i": 96,
+					"t": "mismo",
+					"d": 30.218,
+					"h": 30.298
+				},
+				{
+					"i": 97,
+					"t": "pasa",
+					"d": 30.458,
+					"h": 30.528
+				}
+			]
+		},
+		{
+			"id": "s47",
+			"desde": 30.6667,
+			"hasta": 31.3333,
+			"palabras": [
+				{
+					"i": 98,
+					"t": "con",
+					"d": 30.678,
+					"h": 30.778
+				},
+				{
+					"i": 99,
+					"t": "tu",
+					"d": 30.778,
+					"h": 30.888
+				},
+				{
+					"i": 100,
+					"t": "marketing.",
+					"d": 31.078,
+					"h": 31.333
+				}
+			]
+		},
+		{
+			"id": "s48",
+			"desde": 31.4667,
+			"hasta": 32.2333,
+			"palabras": [
+				{
+					"i": 101,
+					"t": "En",
+					"d": 31.471,
+					"h": 31.491
+				},
+				{
+					"i": 102,
+					"t": "room37",
+					"d": 31.624,
+					"h": 32.133
+				}
+			]
+		},
+		{
+			"id": "s49",
+			"desde": 32.2333,
+			"hasta": 32.7667,
+			"palabras": [
+				{
+					"i": 103,
+					"t": "lo",
+					"d": 32.224,
+					"h": 32.304
+				},
+				{
+					"i": 104,
+					"t": "llamamos",
+					"d": 32.384,
+					"h": 32.764
+				}
+			]
+		},
+		{
+			"id": "s50",
+			"desde": 32.7667,
+			"hasta": 33.2,
+			"palabras": [
+				{
+					"i": 105,
+					"t": "Arquitectura",
+					"d": 32.764,
+					"h": 33.204
+				}
+			]
+		},
+		{
+			"id": "s51",
+			"desde": 33.2,
+			"hasta": 34.0333,
+			"palabras": [
+				{
+					"i": 106,
+					"t": "de",
+					"d": 33.204,
+					"h": 33.304
+				},
+				{
+					"i": 107,
+					"t": "Crecimiento.",
+					"d": 33.304,
+					"h": 34.033
+				}
+			]
+		},
+		{
+			"id": "s52",
+			"desde": 34.0667,
+			"hasta": 35.0667,
+			"palabras": [
+				{
+					"i": 108,
+					"t": "La",
+					"d": 34.08,
+					"h": 34.1
+				},
+				{
+					"i": 109,
+					"t": "estructura",
+					"d": 34.284,
+					"h": 34.743
+				}
+			]
+		},
+		{
+			"id": "s53",
+			"desde": 35.0667,
+			"hasta": 36.0,
+			"palabras": [
+				{
+					"i": 110,
+					"t": "consiste",
+					"d": 35.068,
+					"h": 35.784
+				},
+				{
+					"i": 111,
+					"t": "en",
+					"d": 35.784,
+					"h": 35.924
+				}
+			]
+		},
+		{
+			"id": "s54",
+			"desde": 36.0,
+			"hasta": 36.8,
+			"palabras": [
+				{
+					"i": 112,
+					"t": "atraer,",
+					"d": 35.984,
+					"h": 36.434
+				}
+			]
+		},
+		{
+			"id": "s55",
+			"desde": 36.8,
+			"hasta": 37.4,
+			"palabras": [
+				{
+					"i": 113,
+					"t": "convertir",
+					"d": 36.785,
+					"h": 37.404
+				}
+			]
+		},
+		{
+			"id": "s56",
+			"desde": 37.4,
+			"hasta": 38.0,
+			"palabras": [
+				{
+					"i": 114,
+					"t": "y",
+					"d": 37.404,
+					"h": 37.454
+				},
+				{
+					"i": 115,
+					"t": "conservar",
+					"d": 37.704,
+					"h": 38.004
+				}
+			]
+		},
+		{
+			"id": "s57",
+			"desde": 38.0,
+			"hasta": 38.8,
+			"palabras": [
+				{
+					"i": 116,
+					"t": "a",
+					"d": 38.004,
+					"h": 38.054
+				},
+				{
+					"i": 117,
+					"t": "tus",
+					"d": 38.144,
+					"h": 38.304
+				},
+				{
+					"i": 118,
+					"t": "clientes.",
+					"d": 38.424,
+					"h": 38.8
+				}
+			]
+		},
+		{
+			"id": "s58",
+			"desde": 38.9,
+			"hasta": 39.6333,
+			"palabras": [
+				{
+					"i": 119,
+					"t": "Y",
+					"d": 38.899,
+					"h": 38.919
+				},
+				{
+					"i": 120,
+					"t": "esto",
+					"d": 39.138,
+					"h": 39.158
+				},
+				{
+					"i": 121,
+					"t": "consta",
+					"d": 39.378,
+					"h": 39.538
+				}
+			]
+		},
+		{
+			"id": "s59",
+			"desde": 39.6333,
+			"hasta": 40.4667,
+			"palabras": [
+				{
+					"i": 122,
+					"t": "de",
+					"d": 39.618,
+					"h": 39.758
+				},
+				{
+					"i": 123,
+					"t": "tres",
+					"d": 39.838,
+					"h": 39.998
+				},
+				{
+					"i": 124,
+					"t": "pasos.",
+					"d": 39.998,
+					"h": 40.467
+				}
+			]
+		},
+		{
+			"id": "s60",
+			"desde": 40.5667,
+			"hasta": 41.0667,
+			"palabras": [
+				{
+					"i": 125,
+					"t": "Uno:",
+					"d": 40.552,
+					"h": 40.904
+				}
+			]
+		},
+		{
+			"id": "s61",
+			"desde": 41.0667,
+			"hasta": 42.1333,
+			"palabras": [
+				{
+					"i": 126,
+					"t": "descubrimiento.",
+					"d": 41.064,
+					"h": 42.112
+				}
+			]
+		},
+		{
+			"id": "s62",
+			"desde": 42.1333,
+			"hasta": 42.7333,
+			"palabras": [
+				{
+					"i": 127,
+					"t": "Entendemos",
+					"d": 42.122,
+					"h": 42.673
+				}
+			]
+		},
+		{
+			"id": "s63",
+			"desde": 42.7333,
+			"hasta": 43.6333,
+			"palabras": [
+				{
+					"i": 128,
+					"t": "tu",
+					"d": 42.724,
+					"h": 42.893
+				},
+				{
+					"i": 129,
+					"t": "negocio,",
+					"d": 42.964,
+					"h": 43.454
+				}
+			]
+		},
+		{
+			"id": "s64",
+			"desde": 43.6333,
+			"hasta": 44.5667,
+			"palabras": [
+				{
+					"i": 130,
+					"t": "tu",
+					"d": 43.648,
+					"h": 43.668
+				},
+				{
+					"i": 131,
+					"t": "mercado",
+					"d": 44.124,
+					"h": 44.564
+				}
+			]
+		},
+		{
+			"id": "s65",
+			"desde": 44.5667,
+			"hasta": 45.1333,
+			"palabras": [
+				{
+					"i": 132,
+					"t": "y",
+					"d": 44.583,
+					"h": 44.634
+				},
+				{
+					"i": 133,
+					"t": "qué",
+					"d": 44.664,
+					"h": 44.684
+				},
+				{
+					"i": 134,
+					"t": "está",
+					"d": 44.924,
+					"h": 45.144
+				}
+			]
+		},
+		{
+			"id": "s66",
+			"desde": 45.1333,
+			"hasta": 45.5,
+			"palabras": [
+				{
+					"i": 135,
+					"t": "frenando",
+					"d": 45.144,
+					"h": 45.484
+				}
+			]
+		},
+		{
+			"id": "s67",
+			"desde": 45.5,
+			"hasta": 46.2,
+			"palabras": [
+				{
+					"i": 136,
+					"t": "tu",
+					"d": 45.484,
+					"h": 45.644
+				},
+				{
+					"i": 137,
+					"t": "crecimiento.",
+					"d": 45.644,
+					"h": 46.2
+				}
+			]
+		},
+		{
+			"id": "s68",
+			"desde": 46.3333,
+			"hasta": 46.8667,
+			"palabras": [
+				{
+					"i": 138,
+					"t": "Dos:",
+					"d": 46.339,
+					"h": 46.738
+				}
+			]
+		},
+		{
+			"id": "s69",
+			"desde": 46.8667,
+			"hasta": 47.5333,
+			"palabras": [
+				{
+					"i": 139,
+					"t": "diseñamos",
+					"d": 46.855,
+					"h": 47.458
+				}
+			]
+		},
+		{
+			"id": "s70",
+			"desde": 47.6333,
+			"hasta": 48.4667,
+			"palabras": [
+				{
+					"i": 140,
+					"t": "tu",
+					"d": 47.631,
+					"h": 47.744
+				},
+				{
+					"i": 141,
+					"t": "mensaje,",
+					"d": 47.764,
+					"h": 48.364
+				}
+			]
+		},
+		{
+			"id": "s71",
+			"desde": 48.4667,
+			"hasta": 49.1333,
+			"palabras": [
+				{
+					"i": 142,
+					"t": "tu",
+					"d": 48.461,
+					"h": 48.481
+				},
+				{
+					"i": 143,
+					"t": "marca",
+					"d": 48.724,
+					"h": 49.124
+				}
+			]
+		},
+		{
+			"id": "s72",
+			"desde": 49.1333,
+			"hasta": 49.8333,
+			"palabras": [
+				{
+					"i": 144,
+					"t": "y",
+					"d": 49.124,
+					"h": 49.184
+				},
+				{
+					"i": 145,
+					"t": "el",
+					"d": 49.316,
+					"h": 49.364
+				},
+				{
+					"i": 146,
+					"t": "camino",
+					"d": 49.684,
+					"h": 49.844
+				}
+			]
+		},
+		{
+			"id": "s73",
+			"desde": 49.8333,
+			"hasta": 50.1667,
+			"palabras": [
+				{
+					"i": 147,
+					"t": "que",
+					"d": 49.844,
+					"h": 50.004
+				},
+				{
+					"i": 148,
+					"t": "lleva",
+					"d": 50.004,
+					"h": 50.164
+				}
+			]
+		},
+		{
+			"id": "s74",
+			"desde": 50.1667,
+			"hasta": 50.9,
+			"palabras": [
+				{
+					"i": 149,
+					"t": "la",
+					"d": 50.164,
+					"h": 50.294
+				},
+				{
+					"i": 150,
+					"t": "persona",
+					"d": 50.464,
+					"h": 50.884
+				}
+			]
+		},
+		{
+			"id": "s75",
+			"desde": 50.9,
+			"hasta": 51.5667,
+			"palabras": [
+				{
+					"i": 151,
+					"t": "hasta",
+					"d": 50.884,
+					"h": 51.164
+				},
+				{
+					"i": 152,
+					"t": "convertirse",
+					"d": 51.164,
+					"h": 51.564
+				}
+			]
+		},
+		{
+			"id": "s76",
+			"desde": 51.5667,
+			"hasta": 52.2,
+			"palabras": [
+				{
+					"i": 153,
+					"t": "en",
+					"d": 51.564,
+					"h": 51.664
+				},
+				{
+					"i": 154,
+					"t": "tu",
+					"d": 51.664,
+					"h": 51.903
+				},
+				{
+					"i": 155,
+					"t": "cliente.",
+					"d": 51.924,
+					"h": 52.2
+				}
+			]
+		},
+		{
+			"id": "s77",
+			"desde": 52.3333,
+			"hasta": 52.8,
+			"palabras": [
+				{
+					"i": 156,
+					"t": "Tres:",
+					"d": 52.339,
+					"h": 52.554
+				}
+			]
+		},
+		{
+			"id": "s78",
+			"desde": 52.8,
+			"hasta": 53.7333,
+			"palabras": [
+				{
+					"i": 157,
+					"t": "implementamos.",
+					"d": 52.81,
+					"h": 53.733
+				}
+			]
+		},
+		{
+			"id": "s79",
+			"desde": 53.8,
+			"hasta": 54.3667,
+			"palabras": [
+				{
+					"i": 158,
+					"t": "Ponemos",
+					"d": 53.811,
+					"h": 54.028
+				},
+				{
+					"i": 159,
+					"t": "todo",
+					"d": 54.238,
+					"h": 54.358
+				}
+			]
+		},
+		{
+			"id": "s80",
+			"desde": 54.3667,
+			"hasta": 54.7333,
+			"palabras": [
+				{
+					"i": 160,
+					"t": "el",
+					"d": 54.358,
+					"h": 54.468
+				},
+				{
+					"i": 161,
+					"t": "sistema",
+					"d": 54.598,
+					"h": 54.738
+				}
+			]
+		},
+		{
+			"id": "s81",
+			"desde": 54.7333,
+			"hasta": 55.3667,
+			"palabras": [
+				{
+					"i": 162,
+					"t": "en",
+					"d": 54.738,
+					"h": 54.877
+				},
+				{
+					"i": 163,
+					"t": "marcha,",
+					"d": 54.958,
+					"h": 55.358
+				}
+			]
+		},
+		{
+			"id": "s82",
+			"desde": 55.3667,
+			"hasta": 55.7333,
+			"palabras": [
+				{
+					"i": 164,
+					"t": "medimos",
+					"d": 55.358,
+					"h": 55.718
+				}
+			]
+		},
+		{
+			"id": "s83",
+			"desde": 55.7333,
+			"hasta": 56.5,
+			"palabras": [
+				{
+					"i": 165,
+					"t": "y",
+					"d": 55.718,
+					"h": 55.777
+				},
+				{
+					"i": 166,
+					"t": "ajustamos.",
+					"d": 55.918,
+					"h": 56.5
+				}
+			]
+		},
+		{
+			"id": "s84",
+			"desde": 56.6333,
+			"hasta": 57.3667,
+			"palabras": [
+				{
+					"i": 167,
+					"t": "Así",
+					"d": 56.637,
+					"h": 56.886
+				},
+				{
+					"i": 168,
+					"t": "todo",
+					"d": 57.126,
+					"h": 57.366
+				}
+			]
+		},
+		{
+			"id": "s85",
+			"desde": 57.3667,
+			"hasta": 58.2333,
+			"palabras": [
+				{
+					"i": 169,
+					"t": "trabaja",
+					"d": 57.366,
+					"h": 57.706
+				},
+				{
+					"i": 170,
+					"t": "junto.",
+					"d": 57.706,
+					"h": 58.156
+				}
+			]
+		},
+		{
+			"id": "s86",
+			"desde": 58.2333,
+			"hasta": 59.0667,
+			"palabras": [
+				{
+					"i": 171,
+					"t": "Tu",
+					"d": 58.233,
+					"h": 58.376
+				},
+				{
+					"i": 172,
+					"t": "página",
+					"d": 58.406,
+					"h": 58.726
+				},
+				{
+					"i": 173,
+					"t": "web,",
+					"d": 58.746,
+					"h": 59.053
+				}
+			]
+		},
+		{
+			"id": "s87",
+			"desde": 59.0667,
+			"hasta": 59.8,
+			"palabras": [
+				{
+					"i": 174,
+					"t": "tus",
+					"d": 59.063,
+					"h": 59.166
+				},
+				{
+					"i": 175,
+					"t": "campañas",
+					"d": 59.246,
+					"h": 59.786
+				}
+			]
+		},
+		{
+			"id": "s88",
+			"desde": 59.8,
+			"hasta": 60.9,
+			"palabras": [
+				{
+					"i": 176,
+					"t": "y",
+					"d": 59.786,
+					"h": 59.836
+				},
+				{
+					"i": 177,
+					"t": "tu",
+					"d": 59.886,
+					"h": 60.036
+				},
+				{
+					"i": 178,
+					"t": "CRM.",
+					"d": 60.126,
+					"h": 60.636
+				}
+			]
+		},
+		{
+			"id": "s89",
+			"desde": 60.9,
+			"hasta": 61.4,
+			"palabras": [
+				{
+					"i": 179,
+					"t": "Si",
+					"d": 60.894,
+					"h": 60.914
+				},
+				{
+					"i": 180,
+					"t": "ya",
+					"d": 60.986,
+					"h": 61.006
+				},
+				{
+					"i": 181,
+					"t": "inviertes",
+					"d": 61.126,
+					"h": 61.386
+				}
+			]
+		},
+		{
+			"id": "s90",
+			"desde": 61.4,
+			"hasta": 62.1333,
+			"palabras": [
+				{
+					"i": 182,
+					"t": "en",
+					"d": 61.386,
+					"h": 61.496
+				},
+				{
+					"i": 183,
+					"t": "marketing",
+					"d": 61.706,
+					"h": 62.133
+				}
+			]
+		},
+		{
+			"id": "s91",
+			"desde": 62.2333,
+			"hasta": 63.0,
+			"palabras": [
+				{
+					"i": 184,
+					"t": "y",
+					"d": 62.235,
+					"h": 62.255
+				},
+				{
+					"i": 185,
+					"t": "los",
+					"d": 62.339,
+					"h": 62.519
+				},
+				{
+					"i": 186,
+					"t": "resultados",
+					"d": 62.719,
+					"h": 62.999
+				}
+			]
+		},
+		{
+			"id": "s92",
+			"desde": 63.0,
+			"hasta": 63.3667,
+			"palabras": [
+				{
+					"i": 187,
+					"t": "no",
+					"d": 62.999,
+					"h": 63.119
+				},
+				{
+					"i": 188,
+					"t": "son",
+					"d": 63.119,
+					"h": 63.219
+				},
+				{
+					"i": 189,
+					"t": "lo",
+					"d": 63.219,
+					"h": 63.339
+				}
+			]
+		},
+		{
+			"id": "s93",
+			"desde": 63.3667,
+			"hasta": 63.9667,
+			"palabras": [
+				{
+					"i": 190,
+					"t": "que",
+					"d": 63.359,
+					"h": 63.419
+				},
+				{
+					"i": 191,
+					"t": "esperas,",
+					"d": 63.479,
+					"h": 63.967
+				}
+			]
+		},
+		{
+			"id": "s94",
+			"desde": 63.9667,
+			"hasta": 64.3333,
+			"palabras": [
+				{
+					"i": 192,
+					"t": "agenda",
+					"d": 63.977,
+					"h": 64.339
+				}
+			]
+		},
+		{
+			"id": "s95",
+			"desde": 64.3333,
+			"hasta": 64.8333,
+			"palabras": [
+				{
+					"i": 193,
+					"t": "una",
+					"d": 64.339,
+					"h": 64.389
+				},
+				{
+					"i": 194,
+					"t": "sesión",
+					"d": 64.499,
+					"h": 64.789
+				}
+			]
+		},
+		{
+			"id": "s96",
+			"desde": 64.8333,
+			"hasta": 65.3667,
+			"palabras": [
+				{
+					"i": 195,
+					"t": "conmigo.",
+					"d": 64.819,
+					"h": 65.367
+				}
+			]
+		},
+		{
+			"id": "s97",
+			"desde": 65.4667,
+			"hasta": 65.9,
+			"palabras": [
+				{
+					"i": 196,
+					"t": "Link",
+					"d": 65.453,
+					"h": 65.613
+				},
+				{
+					"i": 197,
+					"t": "en",
+					"d": 65.793,
+					"h": 65.813
+				}
+			]
+		},
+		{
+			"id": "s98",
+			"desde": 65.9,
+			"hasta": 66.7667,
+			"palabras": [
+				{
+					"i": 198,
+					"t": "mi",
+					"d": 65.893,
+					"h": 65.963
+				},
+				{
+					"i": 199,
+					"t": "biografía.",
+					"d": 65.993,
+					"h": 66.767
+				}
+			]
+		}
+	],
+	"resaltar_palabras": [],
+	"tarjetas": [],
+	"stickers": [],
+	"inserts": [],
+	"zooms": [],
+	"efectos": [],
+	"sfx_extra": [],
+	"cierre": {
+		"desde": 66.7667,
+		"color": "#171717",
+		"fundido_s": 0.5,
+		"adelanto_s": 1.1334,
+		"logo": {
+			"asset": "biblioteca/stickers/propios/room37/logotipo-blanco.png",
+			"caja": {
+				"x": 540,
+				"y": 830,
+				"w": 700
+			}
+		},
+		"cta": null
+	},
+	"escena": {
+		"persona": "p/2026-12-25-reel-room37-largo-c/persona.webm",
+		"contraste": "p/2026-12-25-reel-room37-largo-c/contraste.mp4",
+		"oscuro": [],
+		"textos": [
+			{
+				"id": "t01",
+				"desde": 0.0,
+				"hasta": 1.5667,
+				"texto": "Tu marketing",
+				"voz": "fina",
+				"y": 322,
+				"tamano_px": 178,
+				"entrada": "corte",
+				"salida": "persiana",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t02",
+				"desde": 0.7333,
+				"hasta": 1.5667,
+				"texto": "no está mal.",
+				"voz": "gruesa",
+				"y": 478,
+				"tamano_px": 158,
+				"entrada": "persiana",
+				"salida": "persiana",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t04",
+				"desde": 1.9333,
+				"hasta": 2.7,
+				"texto": "que trabaje",
+				"voz": "gruesa",
+				"y": 330,
+				"tamano_px": 170,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t05",
+				"desde": 2.7,
+				"hasta": 3.3,
+				"texto": "en equipo.",
+				"voz": "gruesa",
+				"y": 300,
+				"tamano_px": 186,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t10",
+				"desde": 8.1667,
+				"hasta": 9.4333,
+				"texto": "ya lo intentaste",
+				"voz": "fina",
+				"y": 290,
+				"tamano_px": 138,
+				"entrada": "letras",
+				"salida": "persiana",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t11",
+				"desde": 17.6,
+				"hasta": 19.0,
+				"texto": "más dinero",
+				"voz": "gruesa",
+				"y": 290,
+				"tamano_px": 176,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t12",
+				"desde": 21.8667,
+				"hasta": 23.5,
+				"texto": "ninguna está mal",
+				"voz": "fina",
+				"y": 290,
+				"tamano_px": 118,
+				"entrada": "letras",
+				"salida": "persiana",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t13",
+				"desde": 24.0333,
+				"hasta": 21.8667,
+				"texto": "solas.",
+				"voz": "gruesa",
+				"y": 280,
+				"tamano_px": 150,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t14",
+				"desde": 29.5,
+				"hasta": 29.9,
+				"texto": "un plano.",
+				"voz": "gruesa",
+				"y": 400,
+				"tamano_px": 196,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t15",
+				"desde": 30.7333,
+				"hasta": 28.1667,
+				"texto": "tu marketing",
+				"voz": "media",
+				"y": 284,
+				"tamano_px": 140,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t16",
+				"desde": 32.7333,
+				"hasta": 33.2333,
+				"texto": "Arquitectura",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t17",
+				"desde": 33.2667,
+				"hasta": 35.7,
+				"texto": "Arquitectura de Crecimiento",
+				"voz": "gruesa",
+				"y": 266,
+				"tamano_px": 70,
+				"entrada": "corte",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t18",
+				"desde": 35.9333,
+				"hasta": 36.7333,
+				"texto": "atraer",
+				"voz": "gruesa",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t19",
+				"desde": 36.7333,
+				"hasta": 37.6667,
+				"texto": "convertir",
+				"voz": "gruesa",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t20",
+				"desde": 37.6667,
+				"hasta": 38.8333,
+				"texto": "conservar",
+				"voz": "gruesa",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t21",
+				"desde": 39.8,
+				"hasta": 40.5,
+				"texto": "tres pasos",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "n1",
+				"desde": 40.5667,
+				"hasta": 46.2667,
+				"texto": "1",
+				"voz": "fina",
+				"y": 430,
+				"tamano_px": 400,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 108,
+				"detras": true
+			},
+			{
+				"id": "t22",
+				"desde": 41.0333,
+				"hasta": 42.7,
+				"texto": "descubrimiento",
+				"voz": "gruesa",
+				"y": 266,
+				"tamano_px": 104,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 590,
+				"detras": true
+			},
+			{
+				"id": "t23",
+				"desde": 42.9333,
+				"hasta": 43.8333,
+				"texto": "tu negocio",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 590,
+				"detras": true
+			},
+			{
+				"id": "t24",
+				"desde": 44.1,
+				"hasta": 44.7333,
+				"texto": "tu mercado",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 590,
+				"detras": true
+			},
+			{
+				"id": "t25",
+				"desde": 45.1,
+				"hasta": 46.2667,
+				"texto": "qué está frenando",
+				"voz": "gruesa",
+				"y": 266,
+				"tamano_px": 94,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 600,
+				"detras": true
+			},
+			{
+				"id": "n2",
+				"desde": 46.3333,
+				"hasta": 52.2667,
+				"texto": "2",
+				"voz": "fina",
+				"y": 450,
+				"tamano_px": 400,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 918,
+				"detras": true
+			},
+			{
+				"id": "t26",
+				"desde": 46.8,
+				"hasta": 47.6333,
+				"texto": "diseñamos",
+				"voz": "gruesa",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t27",
+				"desde": 47.7333,
+				"hasta": 48.5333,
+				"texto": "tu mensaje",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t28",
+				"desde": 48.7,
+				"hasta": 49.5,
+				"texto": "tu marca",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t29",
+				"desde": 49.6333,
+				"hasta": 51.6,
+				"texto": "el camino",
+				"voz": "media",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "letras",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t30",
+				"desde": 51.9,
+				"hasta": 52.2667,
+				"texto": "tu cliente.",
+				"voz": "gruesa",
+				"y": 264,
+				"tamano_px": 122,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "n3",
+				"desde": 52.3333,
+				"hasta": 56.5667,
+				"texto": "3",
+				"voz": "fina",
+				"y": 470,
+				"tamano_px": 400,
+				"entrada": "grande",
+				"salida": "corte",
+				"color": "negro",
+				"x": 918,
+				"detras": true
+			},
+			{
+				"id": "t31",
+				"desde": 52.7667,
+				"hasta": 54.7,
+				"texto": "implementamos",
+				"voz": "gruesa",
+				"y": 266,
+				"tamano_px": 98,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t32",
+				"desde": 54.9333,
+				"hasta": 55.3333,
+				"texto": "en marcha",
+				"voz": "media",
+				"y": 284,
+				"tamano_px": 150,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t33",
+				"desde": 55.3333,
+				"hasta": 55.8667,
+				"texto": "medimos",
+				"voz": "gruesa",
+				"y": 284,
+				"tamano_px": 160,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t34",
+				"desde": 55.8667,
+				"hasta": 56.5667,
+				"texto": "ajustamos",
+				"voz": "gruesa",
+				"y": 284,
+				"tamano_px": 152,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 440,
+				"detras": true
+			},
+			{
+				"id": "t35",
+				"desde": 57.1,
+				"hasta": 57.6667,
+				"texto": "Todo",
+				"voz": "fina",
+				"y": 290,
+				"tamano_px": 190,
+				"entrada": "persiana",
+				"salida": "corte",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t36",
+				"desde": 57.6667,
+				"hasta": 58.3333,
+				"texto": "junto.",
+				"voz": "gruesa",
+				"y": 300,
+				"tamano_px": 200,
+				"entrada": "grande",
+				"salida": "fundido",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t37",
+				"desde": 62.6667,
+				"hasta": 63.1667,
+				"texto": "los resultados",
+				"voz": "fina",
+				"y": 290,
+				"tamano_px": 146,
+				"entrada": "persiana",
+				"salida": "persiana",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			},
+			{
+				"id": "t38",
+				"desde": 63.1667,
+				"hasta": 63.9333,
+				"texto": "lo que esperas",
+				"voz": "gruesa",
+				"y": 290,
+				"tamano_px": 134,
+				"entrada": "persiana",
+				"salida": "persiana",
+				"color": "negro",
+				"x": 540,
+				"detras": true
+			}
+		],
+		"graficos": [
+			{
+				"id": "r1",
+				"tipo": "regla",
+				"desde": 2.9667,
+				"hasta": 3.3,
+				"x": 540,
+				"y": 226,
+				"w": 180,
+				"detras": true
+			},
+			{
+				"id": "g1",
+				"tipo": "modulos",
+				"compacta": true,
+				"desde": 3.7667,
+				"hasta": 8.1333,
+				"y": 290,
+				"conexion": "rota",
+				"conexion_en": 6.9,
+				"items": [
+					{
+						"texto": "Página web",
+						"icono": "pagina",
+						"en": 3.7667
+					},
+					{
+						"texto": "Campañas",
+						"icono": "campana",
+						"en": 4.7333
+					},
+					{
+						"texto": "CRM",
+						"icono": "crm",
+						"en": 5.8
+					}
+				],
+				"detras": true
+			},
+			{
+				"id": "g2",
+				"tipo": "intentos",
+				"desde": 9.9667,
+				"hasta": 12.7333,
+				"y": 286,
+				"paso": 98,
+				"tamano_px": 122,
+				"items": [
+					{
+						"texto": "otra agencia",
+						"en": 9.9667,
+						"tacha_en": 11.6667
+					}
+				],
+				"detras": true
+			},
+			{
+				"id": "g3",
+				"tipo": "intentos",
+				"desde": 13.6667,
+				"hasta": 16.5667,
+				"y": 286,
+				"paso": 98,
+				"tamano_px": 122,
+				"items": [
+					{
+						"texto": "página nueva",
+						"en": 13.6667,
+						"tacha_en": 15.7667
+					}
+				],
+				"detras": true
+			},
+			{
+				"id": "g4",
+				"tipo": "lineas",
+				"plana": true,
+				"tema": "claro",
+				"desde": 19.0667,
+				"hasta": 21.8667,
+				"firme": {
+					"texto": "Leads",
+					"en": 19.2,
+					"hasta": 20.1333
+				},
+				"inestable": {
+					"texto": "Ventas",
+					"en": 20.8667,
+					"hasta": 21.6
+				},
+				"detras": true
+			},
+			{
+				"id": "g5",
+				"tipo": "plano",
+				"desde": 24.6333,
+				"hasta": 30.7333,
+				"cotas_en": 28.2667,
+				"tenue_en": 29.5,
+				"detras": true
+			},
+			{
+				"id": "g6",
+				"tipo": "logo",
+				"desde": 31.5667,
+				"hasta": 32.7,
+				"asset": "biblioteca/stickers/propios/room37/logotipo.png",
+				"asset_claro": "biblioteca/stickers/propios/room37/logotipo-blanco.png",
+				"x": 540,
+				"y": 246,
+				"w": 460,
+				"detras": true
+			},
+			{
+				"id": "r2",
+				"tipo": "regla",
+				"desde": 34.3,
+				"hasta": 35.7,
+				"x": 540,
+				"y": 222,
+				"w": 150,
+				"detras": true
+			},
+			{
+				"id": "g7",
+				"tipo": "modulos",
+				"compacta": true,
+				"desde": 58.3667,
+				"hasta": 60.8333,
+				"y": 290,
+				"conexion": "firme",
+				"conexion_en": 60.1667,
+				"items": [
+					{
+						"texto": "Página web",
+						"icono": "pagina",
+						"en": 58.3667
+					},
+					{
+						"texto": "Campañas",
+						"icono": "campana",
+						"en": 59.2
+					},
+					{
+						"texto": "CRM",
+						"icono": "crm",
+						"en": 60.1
+					}
+				],
+				"detras": true
+			},
+			{
+				"id": "g8",
+				"tipo": "boton",
+				"desde": 63.9667,
+				"hasta": 68.9333,
+				"texto": "AGENDA UNA SESIÓN",
+				"y": 1540,
+				"y_final": 1080,
+				"mover_en": 65.6667,
+				"detras": false
+			}
+		],
+		"latigos": [],
+		"subtitulos": {
+			"y": 1435,
+			"tamano_px": 66,
+			"ocultos": [
+				"s94",
+				"s95",
+				"s96"
+			]
+		}
+	},
+	"estilos": {},
+	"audio": {
+		"lufs": -14,
+		"pico_dbtp": -1.5
+	}
+}

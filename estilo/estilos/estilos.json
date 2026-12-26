@@ -1,0 +1,26 @@
+{
+	"_nota": "Registro de estilos de edición del creador / Registry of the creator's editing styles. Estados / states: base, en-prueba, aprobado, descartado (los descartados no se ofrecen al editar / discarded ones are not offered when editing). Al editar: si el creador nombra el estilo se usa ese; si no, Claude pregunta cuál / When editing: if the creator names a style, use it; otherwise ask which one.",
+	"oficial": null,
+	"estilos": [
+		{
+			"id": "base-neutra",
+			"nombre": "Base neutra",
+			"carpeta": "estilo/estilos/base-neutra",
+			"estado": "base",
+			"desde": null,
+			"referencia": null,
+			"resumen": "Arranque genérico / generic starter: subtítulos blancos con borde negro de 2–3 palabras abajo, tarjetas de palabra clave, sin stickers ni memes, velocidad 1.0, corta silencios.",
+			"version": 1
+		},
+		{
+			"id": "estilo-room37",
+			"nombre": "room37",
+			"carpeta": "estilo/estilos/estilo-room37",
+			"estado": "aprobado",
+			"desde": "2026-12-15",
+			"referencia": "proyectos/2026-12-25-reel-room37-largo-c/salida/final-v3.mp4",
+			"resumen": "Texto enorme detrás de la persona que cambia de tamaño y peso con la voz y pasa a blanco sobre zonas oscuras; luz natural, sin fondos oscuros ni brincos, un solo tono en todo el video; gráficos de línea fina; marca room37 (Ingra, negro, blanco y naranja como señal); cierre negro con logo y botón. Referencia: 6 reels de justyn.ai.",
+			"version": 1
+		}
+	]
+}
